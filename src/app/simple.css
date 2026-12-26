@@ -104,14 +104,17 @@ body { font-family:var(--font-display),Arial,sans-serif; }
 
 html.dark {
   color-scheme: dark;
-  --bg:#0c101b; --panel:#141b2c; --fg:#f1f4ff; --fg-muted:#bdc6db; --fg-subtle:#9faecc;
-  --border:#293249; --border-strong:#475677; --signal:#89a9ff; --signal-dim:#202f58; --button:#3459e5;
+  --bg:#171717; --panel:#212121; --fg:#e6e4e1; --fg-muted:#bebdbb; --fg-subtle:#a6a5a3;
+  --border:#333333; --border-strong:#565656; --signal:#9cafd2; --signal-dim:#2e3036; --button:#455f89;
 }
 .theme-toggle { display:grid; place-items:center; width:38px; height:38px; border-radius:50%; color:var(--fg); border:1px solid var(--border); background:var(--panel); }
 .theme-toggle:hover { color:var(--signal); border-color:var(--signal); }
+.dark .simple-button-primary:hover { background:#536d96; }
+.dark .simple-card-meta span+span:before { color:#868686; }
+.dark ::selection { color:#eee; background:#40506c; }
 .dark .to-dark,.light .to-light { display:none; }
-.dark [role=dialog] .bg-bg-muted { background:#0c101b; }
-.dark [role=dialog] span.rounded-full,.dark .skill-route-card .home-project-tags span { background:var(--signal-dim); color:#bfd0ff; }
+.dark [role=dialog] .bg-bg-muted { background:#171717; }
+.dark [role=dialog] span.rounded-full,.dark .skill-route-card .home-project-tags span { background:var(--signal-dim); color:#bbc5d6; }
 .skills-section { display:grid; grid-template-columns:1fr 2.5fr; gap:2rem; }
 .skills-section dl>div { display:grid; grid-template-columns:11rem 1fr; gap:1rem; padding:1.2rem 0; }
 .skills-section dl>div+div { border-top:1px solid var(--border); }

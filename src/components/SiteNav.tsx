@@ -16,7 +16,7 @@ function toggleTheme() {
   const theme = root.classList.contains("dark") ? "light" : "dark";
   root.className = theme;
   document.querySelector('meta[name="theme-color"]')?.setAttribute(
-    "content", theme === "dark" ? "#0c101b" : "#fafaf9"
+    "content", theme === "dark" ? "#171717" : "#fafaf9"
   );
   try {
     localStorage.setItem("portfolio-theme", theme);
