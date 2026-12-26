@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Syne, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import { siteConfig } from "@/data/site";
 import { AppShell } from "@/components/AppShell";
 import "./globals.css";
 import "./simple.css";
 
-const display = Syne({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const display = Inter({ subsets: ["latin"], variable: "--font-display", display: "swap" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
@@ -27,11 +27,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#090e10", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#fafaf9", colorScheme: "light" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="light">
       <body className={[display.variable, mono.variable, "font-sans", "antialiased", "bg-bg", "text-fg"].join(" ")}>
         <AppShell>{children}</AppShell>
       </body>

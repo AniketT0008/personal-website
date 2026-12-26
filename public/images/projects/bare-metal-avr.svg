@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<rect width="800" height="450" fill="#0a1012"/>
-<path d="M320 145H480V305H320Z" stroke="#496260" stroke-width="5"/>
-<path d="M340 145v-24M340 305v24M320 165h-24M480 165h24" stroke="#496260" stroke-width="5"/>
-<path d="M370 145v-24M370 305v24M320 195h-24M480 195h24" stroke="#496260" stroke-width="5"/>
-<path d="M400 145v-24M400 305v24M320 225h-24M480 225h24" stroke="#496260" stroke-width="5"/>
-<path d="M430 145v-24M430 305v24M320 255h-24M480 255h24" stroke="#496260" stroke-width="5"/>
-<path d="M460 145v-24M460 305v24M320 285h-24M480 285h24" stroke="#496260" stroke-width="5"/>
-<path d="M349 249H383V201H418V249H451" stroke="#88d6bd" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
+<rect width="600" height="360" fill="#e6edff"/>
+<rect x="172" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="207" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="242" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="277" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="312" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="347" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="382" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="417" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
+<rect x="142" y="110" width="316" height="140" rx="12" fill="#172345" stroke="#172345" stroke-width="3"/>
+<path d="M142 157A23 23 0 0 1 142 203" fill="#e6edff" stroke="#97b1ff" stroke-width="3"/>
+<circle cx="176" cy="135" r="6" stroke="#ffffff" fill="#ffffff" stroke-width="3"/>
+<path d="M201 204H236V157H277V204H318V157H359V204H401" fill="none" stroke="#ffffff" stroke-width="6"/>
+<circle cx="401" cy="204" r="7" stroke="#ff7143" fill="#ff7143" stroke-width="3"/>
 </svg>

@@ -28,7 +28,7 @@ export default function WorkPage() {
   return (
     <div className="flex flex-col gap-10 px-5 pb-20 pt-10 sm:px-8 md:px-12">
       <h1 className="display-title">
-        builds<span className="signal">.</span>
+        Projects<span className="signal">.</span>
       </h1>
 
 

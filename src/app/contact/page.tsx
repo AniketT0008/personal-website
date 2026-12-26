@@ -19,19 +19,13 @@ const links = [
     href: siteConfig.social.github,
     value: "@AniketT0008",
   },
-  {
-    id: "04",
-    label: "Portfolio",
-    href: siteConfig.url,
-    value: "aniketthakur.vercel.app",
-  },
 ] as const;
 
 export default function ContactPage() {
   return (
     <div className="flex flex-col gap-10 px-5 pb-20 pt-10 sm:px-8 md:px-12">
       <h1 className="display-title">
-        uplink<span className="signal">.</span>
+        Contact<span className="signal">.</span>
       </h1>
 
       <p className="max-w-xl text-lg leading-relaxed text-fg-muted">

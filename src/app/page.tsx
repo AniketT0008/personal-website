@@ -7,7 +7,7 @@ import { ArrowUpRight, Mail } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
-import { projects, getTagById } from "@/data/projects";
+import { projects } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
 const filters = ["All", "Hardware", "Hackathons", "Algorithms"] as const;
@@ -33,46 +33,17 @@ function ProjectCard({
 }) {
   return (
     <article className="simple-card">
-      <button
-        type="button"
-        className="simple-card-media"
-        aria-label={`Open ${project.title} details`}
-        onClick={() => onOpen(project)}
-      >
-        <span className="simple-card-photo">
+      <button type="button" className="project-open" onClick={() => onOpen(project)}
+        aria-label={`Open ${project.title} details`}>
+        <span className="simple-card-media">
           <Image src={project.cover} alt="" fill unoptimized />
         </span>
+        <span className="project-title">{project.title}<ArrowUpRight size={20} aria-hidden /></span>
       </button>
+      <p>{project.summary}</p>
       <div className="simple-card-meta">
         <span>{label}</span>
         <span>{project.year}</span>
-      </div>
-      <h3>{project.title}</h3>
-      <p>{project.summary}</p>
-      <div className="simple-tags">
-        {project.tags.slice(0, 4).map((id) => {
-          const tag = getTagById(id);
-          return tag ? <span key={tag.id}>{tag.label}</span> : null;
-        })}
-      </div>
-      <div className="simple-card-links">
-        {project.demoUrl && (
-          <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-            Demo <ArrowUpRight size={14} aria-hidden />
-          </a>
-        )}
-        {project.githubUrl && (
-          <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-            Source <ArrowUpRight size={14} aria-hidden />
-          </a>
-        )}
-        <button
-          className="simple-text-link"
-          type="button"
-          onClick={() => onOpen(project)}
-        >
-          Details <ArrowUpRight size={14} aria-hidden />
-        </button>
       </div>
     </article>
   );
@@ -90,26 +61,25 @@ export default function HomePage() {
     <div className="simple-home">
       <section className="simple-hero" id="top">
         <div>
-          <p className="simple-eyebrow">McMaster Engineering I · Hamilton, ON</p>
+          <p className="simple-eyebrow">Engineering I &nbsp;/&nbsp; McMaster University</p>
           <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
-        </div>
-        <div className="simple-hero-copy">
           <p className="simple-lede">
             I build robots and write the software that helps them see and move.
-            I work with embedded systems, computer vision and control loops.
+            I’m currently working on computer vision for McMaster’s RoboMaster team.
           </p>
           <div className="simple-actions">
-            <Link className="simple-button simple-button-primary" href="#contact">Get in touch</Link>
+            <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
             <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
-              GitHub <ArrowUpRight size={15} aria-hidden />
+              GitHub <ArrowUpRight size={16} aria-hidden />
             </a>
           </div>
         </div>
+        <Image className="assembly" src="/images/assembly.svg" width={600} height={360} priority unoptimized alt="" />
       </section>
 
       <section className="simple-section" id="projects">
         <header className="simple-section-heading project-heading">
-          <h2>Projects</h2>
+          <h2>Projects <sup>{String(visible.length).padStart(2, "0")}</sup></h2>
           <div className="filters" role="group" aria-label="Filter projects">
             {filters.map((item) => (
               <button type="button" key={item} aria-pressed={filter === item}
@@ -140,7 +110,7 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-        <Link className="simple-text-link" href="/experience">More about education and teams <ArrowUpRight size={14} aria-hidden /></Link>
+        <Link className="simple-text-link" href="/experience">Education and experience <ArrowUpRight size={14} aria-hidden /></Link>
       </section>
 
       <section className="simple-contact" id="contact">

@@ -101,8 +101,7 @@ export const projects: Project[] = [
     id: "portfolio-builder",
     cover: "/images/projects/portfolio-builder.svg",
     title: "ProjectForge AI",
-    summary:
-      "A live full-stack app that turns GitHub repositories and project files into résumé bullets, interview stories, technical docs, and other career-ready material.",
+    summary: "Turns GitHub repositories into technical documentation and interview stories.",
     category: "Hackathons",
     tags: ["nextjs", "typescript", "tailwind", "supabase", "gemini"],
     featured: true,
@@ -124,8 +123,7 @@ export const projects: Project[] = [
     id: "gesture-controlled-robot",
     cover: "/images/projects/gesture-controlled-robot.svg",
     title: "Gesture-Controlled Robot",
-    summary:
-      "Hand landmarks and a compact classifier turn webcam gestures into Wi-Fi drive commands for an ESP32 robot.",
+    summary: "A webcam tracks hand gestures and sends steering commands to an ESP32 robot.",
     category: "Computer Vision",
     tags: ["python", "mediapipe", "opencv", "esp32", "robotics", "wifi-control"],
     featured: true,
@@ -146,8 +144,7 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/queuemerger.svg",
     thumbnailAlt: "Three questions merging into one group",
     title: "QueueMerger",
-    summary:
-      "Groups repeated office-hour questions into root-cause clusters so teaching assistants can resolve common blockers together.",
+    summary: "Groups repeated office-hour questions so one explanation can help several students.",
     category: "Hackathons",
     tags: ["python", "clustering"],
     featured: true,
@@ -165,10 +162,9 @@ export const projects: Project[] = [
     id: "adaptive-study-engine",
     cover: "/images/projects/adaptive-study-engine.svg",
     thumbnail: "/images/projects/adaptive-study-engine.svg",
-    thumbnailAlt: "Spaced repetition with increasing intervals between reviews",
-    title: "Synapse — Adaptive Study Engine",
-    summary:
-      "A study app with teacher-led lessons and adaptive review scheduling built around the SM-2 spaced-repetition algorithm.",
+    thumbnailAlt: "Stack of study cards with a check mark",
+    title: "Synapse",
+    summary: "Schedules study sessions based on how well you remember each lesson.",
     category: "Hackathons",
     tags: ["javascript", "sm2", "learning"],
     featured: true,
@@ -186,8 +182,7 @@ export const projects: Project[] = [
     id: "aurora-ai",
     cover: "/images/projects/aurora-ai.svg",
     title: "Aurora AI",
-    summary:
-      "A multi-agent decision-support prototype that compares user-provided context across career, productivity, and lifestyle questions.",
+    summary: "Compares recommendations from multiple AI agents using the same personal context.",
     category: "Hackathons",
     tags: ["python", "fastapi", "gemini", "opencv"],
     featured: true,
@@ -208,9 +203,8 @@ export const projects: Project[] = [
   {
     id: "pathfinding-visualizer",
     cover: "/images/projects/pathfinding-visualizer.svg",
-    title: "Pathfinding, Side by Side",
-    summary:
-      "A Pygame comparison of BFS, DFS, A*, and bidirectional variants exploring the same generated maze.",
+    title: "Pathfinding Visualizer",
+    summary: "Shows how BFS, DFS and A* explore the same maze, side by side.",
     category: "Software",
     tags: ["python", "pygame", "pathfinding"],
     featured: true,
@@ -229,9 +223,8 @@ export const projects: Project[] = [
   {
     id: "competition-robotics",
     cover: "/images/projects/competition-robotics.svg",
-    title: "Competition Robotics — Maze & Sumo",
-    summary:
-      "Arduino-based autonomous robot builds: 1st place in Maze and 2nd place in Sumo at FEP.",
+    title: "Maze & Sumo Robots",
+    summary: "Two Arduino robots took first in maze solving and second in sumo at FEP.",
     category: "Robotics",
     tags: ["arduino", "cpp", "robotics"],
     thumbnail: "/images/projects/maze-robot-1st.png",
@@ -251,10 +244,9 @@ export const projects: Project[] = [
     id: "pid-self-balancing-robot",
     cover: "/images/projects/pid-self-balancing-robot.svg",
     thumbnail: "/images/projects/pid-self-balancing-robot.svg",
-    thumbnailAlt: "Tilted robot with a wheel correction arrow",
+    thumbnailAlt: "Balancing robot against a damped oscillation curve",
     title: "PID Self-Balancing Robot",
-    summary:
-      "ESP32 pitch estimation and live PID tuning for on-bench tests; gearbox backlash and motor mismatch remain to be retested.",
+    summary: "Bench tests revealed how gearbox play and mismatched motors affect balance.",
     category: "Robotics",
     tags: ["esp32", "cpp", "pid-control", "robotics"],
     problem:
@@ -272,8 +264,7 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/bare-metal-avr.svg",
     thumbnailAlt: "Microcontroller with a digital pulse",
     title: "Bare-Metal AVR Firmware",
-    summary:
-      "Register-level embedded C to configure a microcontroller output, build firmware images, and program the board through its serial bootloader.",
+    summary: "Controls a microcontroller pin directly from C, from register setup to flashing the board.",
     category: "Robotics",
     tags: ["cpp", "embedded-c"],
     problem:

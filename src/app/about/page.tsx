@@ -5,7 +5,7 @@ export default function AboutPage() {
   return (
     <div className="flex flex-col gap-10 px-5 pb-20 pt-10 sm:px-8 md:px-12">
       <h1 className="display-title">
-        profile<span className="signal">.</span>
+        About me<span className="signal">.</span>
       </h1>
 
       <div className="mx-auto grid w-full max-w-4xl gap-10 md:grid-cols-[1.2fr_0.8fr]">

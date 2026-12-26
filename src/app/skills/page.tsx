@@ -8,7 +8,7 @@ export default function SkillsPage() {
       <div>
         <p className="home-section-kicker">Tools used in the work</p>
         <h1 className="display-title">
-          toolkit<span className="signal">.</span>
+          Skills<span className="signal">.</span>
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-fg-muted">
           A practical snapshot of the languages, software, and embedded tools

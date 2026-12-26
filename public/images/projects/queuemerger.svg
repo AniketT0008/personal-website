@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<rect width="800" height="450" fill="#0a1012"/>
-<path d="M263 142C365 142 342 225 427 225" stroke="#496260" stroke-width="5"/>
-<circle cx="263" cy="142" r="9" fill="#88d6bd"/>
-<path d="M263 225C365 225 342 225 427 225" stroke="#496260" stroke-width="5"/>
-<circle cx="263" cy="225" r="9" fill="#88d6bd"/>
-<path d="M263 308C365 308 342 225 427 225" stroke="#496260" stroke-width="5"/>
-<circle cx="263" cy="308" r="9" fill="#88d6bd"/>
-<path d="M427 225H537M501 190L537 225L501 260" stroke="#88d6bd" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
+<rect width="600" height="360" fill="#244bff"/>
+<path d="M173 87H211Q270 87 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
+<rect x="112" y="64" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<path d="M128 87h40" fill="none" stroke="#244bff" stroke-width="5"/>
+<path d="M173 180H211Q270 180 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
+<rect x="112" y="157" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<path d="M128 180h40" fill="none" stroke="#244bff" stroke-width="5"/>
+<path d="M173 273H211Q270 273 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
+<rect x="112" y="250" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<path d="M128 273h40" fill="none" stroke="#244bff" stroke-width="5"/>
+<rect x="385" y="139" width="103" height="82" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
+<path d="M409 178l19 19 36 -36" fill="none" stroke="#244bff" stroke-width="8"/>
 </svg>

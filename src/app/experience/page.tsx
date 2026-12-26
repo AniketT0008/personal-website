@@ -4,7 +4,7 @@ export default function ExperiencePage() {
   return (
     <div className="flex flex-col gap-10 px-5 pb-20 pt-10 sm:px-8 md:px-12">
       <h1 className="display-title">
-        field<span className="signal">.</span>log
+        Experience<span className="signal">.</span>
       </h1>
 
       <div className="mx-auto w-full max-w-5xl border-b border-[color:var(--border)]">
@@ -30,7 +30,6 @@ export default function ExperiencePage() {
                 {entry.description}
               </p>
             </div>
-            <div />
           </article>
         ))}
       </div>
