@@ -1,8 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#91b4ff}[stroke="#244bff"]{stroke:#91b4ff}[fill="#ffffff"]{fill:#e1e5f2}[stroke="#172345"]{stroke:#727db1}[fill="#ffe8d9"]{fill:#59413c}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
-<rect width="600" height="360" fill="#ffe8d9"/>
-<rect x="191" y="93" width="179" height="211" rx="6" fill="#244bff" stroke="#244bff" stroke-width="3"/>
-<rect x="220" y="64" width="179" height="211" rx="6" fill="#ffffff" stroke="#172345" stroke-width="3"/>
-<path d="M250 103H317M250 128H367M250 153H336M250 231H305" fill="none" stroke="#172345" stroke-width="6"/>
-<path d="M368 142Q374 201 429 207Q374 212 368 270Q359 212 307 207Q359 201 368 142Z" fill="#244bff" stroke="#244bff" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--bg:#ffe8d9;--ink:#182753;--paper:#fffdf8;--shade:#a9bee8;--blue:#315be5;--soft:#cadaff;--hot:#ff7a42;--rule:#91a3c6;--none:none}@media(prefers-color-scheme:dark){:root{--bg:#59413c;--ink:#131b30;--paper:#e0e6f4;--shade:#8598c3;--blue:#557fe0;--soft:#91b4ff;--hot:#ffa474;--rule:#8994ac;--none:none}}</style>
+<rect x="0" y="0" width="600" height="360" rx="0" stroke="var(--none)" stroke-width="0" fill="var(--bg)"/>
+<defs>
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="10" cy="10" r="1.05" fill="var(--rule)"/>
+</pattern>
+</defs>
+<rect width="600" height="360" fill="url(#p)" opacity=".32"/>
+<g transform="translate(96 104) skewY(-13)" >
+<rect x="0" y="0" width="144" height="184" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--shade)"/>
+<rect x="0" y="-6" width="144" height="184" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<rect x="0" y="-6" width="144" height="30" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--blue)"/>
+<circle cx="14" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<circle cx="25" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<circle cx="36" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<path d="M40 53L23 70L40 87M70 53L87 70L70 87M61 49L49 91" stroke="var(--blue)" stroke-width="5" fill="var(--none)" />
+<path d="M22 106h79" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M22 121h50" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M22 136h96" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M22 151h63" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+</g>
+<g transform="translate(360 104) skewY(-13)" >
+<rect x="0" y="0" width="144" height="184" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--shade)"/>
+<rect x="0" y="-6" width="144" height="184" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<rect x="0" y="-6" width="144" height="30" rx="9" stroke="var(--ink)" stroke-width="2" fill="var(--blue)"/>
+<circle cx="14" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<circle cx="25" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<circle cx="36" cy="9" r="3" fill="var(--paper)" stroke="var(--none)" stroke-width="2"/>
+<rect x="17" y="41" width="107" height="52" rx="3" stroke="var(--none)" stroke-width="2" fill="var(--soft)"/>
+<path d="M27 81L54 62L76 71L113 49" stroke="var(--ink)" stroke-width="3" fill="var(--none)" />
+<path d="M20 110h96" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M20 125h68" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M20 140h93" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+<path d="M20 155h51" stroke="var(--ink)" stroke-width="4" fill="var(--none)" />
+</g>
+<path d="M243 187H362M255 178L268 187L255 196M331 178L344 187L331 196" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<circle cx="301" cy="187" r="25" fill="var(--blue)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M291 187H311M301 177V197" stroke="var(--paper)" stroke-width="4" fill="var(--none)" />
 </svg>

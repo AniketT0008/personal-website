@@ -1,15 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#48416e}[stroke="#244bff"]{stroke:#48416e}[fill="#ffffff"]{fill:#e1e5f2}[stroke="#ffffff"]{stroke:#e1e5f2}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
-<rect width="600" height="360" fill="#244bff"/>
-<path d="M173 87H211Q270 87 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
-<rect x="112" y="64" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
-<path d="M128 87h40" fill="none" stroke="#244bff" stroke-width="5"/>
-<path d="M173 180H211Q270 180 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
-<rect x="112" y="157" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
-<path d="M128 180h40" fill="none" stroke="#244bff" stroke-width="5"/>
-<path d="M173 273H211Q270 273 285 180H405" fill="none" stroke="#ffffff" stroke-width="5"/>
-<rect x="112" y="250" width="75" height="46" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
-<path d="M128 273h40" fill="none" stroke="#244bff" stroke-width="5"/>
-<rect x="385" y="139" width="103" height="82" rx="6" fill="#ffffff" stroke="#ffffff" stroke-width="3"/>
-<path d="M409 178l19 19 36 -36" fill="none" stroke="#244bff" stroke-width="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--bg:#244bff;--ink:#182753;--paper:#fffdf8;--shade:#a9bee8;--blue:#315be5;--soft:#cadaff;--hot:#ff7a42;--rule:#91a3c6;--none:none}@media(prefers-color-scheme:dark){:root{--bg:#48416e;--ink:#131b30;--paper:#e0e6f4;--shade:#8598c3;--blue:#557fe0;--soft:#91b4ff;--hot:#ffa474;--rule:#8994ac;--none:none}}</style>
+<rect x="0" y="0" width="600" height="360" rx="0" stroke="var(--none)" stroke-width="0" fill="var(--bg)"/>
+<defs>
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="10" cy="10" r="1.05" fill="var(--rule)"/>
+</pattern>
+</defs>
+<rect width="600" height="360" fill="url(#p)" opacity=".32"/>
+<path d="M207 76C302 76 274 120 392 120" stroke="var(--soft)" stroke-width="3" fill="var(--none)" />
+<rect x="95" y="53" width="120" height="46" rx="8" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<circle cx="117" cy="76" r="10" fill="var(--blue)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M139 71h51M139 82h33" stroke="var(--ink)" stroke-width="3" fill="var(--none)" />
+<path d="M207 145C302 145 274 230 392 230" stroke="var(--hot)" stroke-width="3" fill="var(--none)" />
+<rect x="95" y="122" width="120" height="46" rx="8" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<circle cx="117" cy="145" r="10" fill="var(--hot)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M139 140h51M139 151h33" stroke="var(--ink)" stroke-width="3" fill="var(--none)" />
+<path d="M207 214C302 214 274 120 392 120" stroke="var(--soft)" stroke-width="3" fill="var(--none)" />
+<rect x="95" y="191" width="120" height="46" rx="8" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<circle cx="117" cy="214" r="10" fill="var(--blue)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M139 209h51M139 220h33" stroke="var(--ink)" stroke-width="3" fill="var(--none)" />
+<path d="M207 283C302 283 274 230 392 230" stroke="var(--hot)" stroke-width="3" fill="var(--none)" />
+<rect x="95" y="260" width="120" height="46" rx="8" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<circle cx="117" cy="283" r="10" fill="var(--hot)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M139 278h51M139 289h33" stroke="var(--ink)" stroke-width="3" fill="var(--none)" />
+<rect x="388" y="93" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--shade)"/>
+<rect x="381" y="86" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<rect x="374" y="79" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--blue)"/>
+<path d="M394 105h75M394 121h53" stroke="var(--paper)" stroke-width="5" fill="var(--none)" />
+<rect x="388" y="203" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--shade)"/>
+<rect x="381" y="196" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--paper)"/>
+<rect x="374" y="189" width="118" height="70" rx="7" stroke="var(--ink)" stroke-width="2" fill="var(--hot)"/>
+<path d="M394 215h75M394 231h53" stroke="var(--ink)" stroke-width="5" fill="var(--none)" />
 </svg>

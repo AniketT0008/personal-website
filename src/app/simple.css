@@ -104,7 +104,7 @@ body { font-family:var(--font-display),Arial,sans-serif; }
 
 html.dark {
   color-scheme: dark;
-  --bg:#29292d; --panel:#343439; --fg:#f0eeeb; --fg-muted:#ceccd0; --fg-subtle:#b6b5bc;
+  --bg:#1c1c1f; --panel:#343439; --fg:#f0eeeb; --fg-muted:#ceccd0; --fg-subtle:#b6b5bc;
   --border:#44444b; --border-strong:#696971; --signal:#a2bfff; --signal-dim:#393f50; --button:#4265b5;
 }
 .theme-toggle { display:grid; place-items:center; width:38px; height:38px; border-radius:50%; color:var(--fg); border:1px solid var(--border); background:var(--panel); }
@@ -113,7 +113,7 @@ html.dark {
 .dark .simple-card-meta span+span:before { color:#868686; }
 .dark ::selection { color:#eee; background:#40506c; }
 .dark .to-dark,.light .to-light { display:none; }
-.dark [role=dialog] .bg-bg-muted { background:#29292d; }
+.dark [role=dialog] .bg-bg-muted { background:#1c1c1f; }
 .dark [role=dialog] span.rounded-full,.dark .skill-route-card .home-project-tags span { background:var(--signal-dim); color:#c6d7ff; }
 .skills-section { display:grid; grid-template-columns:1fr 2.5fr; gap:2rem; }
 .skills-section dl>div { display:grid; grid-template-columns:11rem 1fr; gap:1rem; padding:1.2rem 0; }

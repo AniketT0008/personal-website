@@ -1,26 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#364f89}[stroke="#97b1ff"]{stroke:#b7ceff}[stroke="#ffffff"]{stroke:#e1e5f2}[fill="#385cff"]{fill:#4b6ec1}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
-<rect width="600" height="360" fill="#244bff"/>
-<path d="M289 290 248 244 213 222 176 178 217 179 254 196 231 92 244 79 284 156 285 55 303 50 318 148 340 74 357 75 350 169 386 123 401 131 374 230 347 291Z" fill="#385cff" stroke="#ffffff" stroke-width="4"/>
-<path d="M289 290L254 196L284 156L318 148L350 169L374 230L289 290L318 148M289 290L284 156M254 196L374 230" fill="none" stroke="#97b1ff" stroke-width="2"/>
-<circle cx="289" cy="290" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="248" cy="244" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="213" cy="222" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="176" cy="178" r="6" stroke="#ffffff" fill="#ff7143" stroke-width="2"/>
-<circle cx="217" cy="179" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="254" cy="196" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="231" cy="92" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="244" cy="79" r="6" stroke="#ffffff" fill="#ff7143" stroke-width="2"/>
-<circle cx="284" cy="156" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="285" cy="55" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="303" cy="50" r="6" stroke="#ffffff" fill="#ff7143" stroke-width="2"/>
-<circle cx="318" cy="148" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="340" cy="74" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="357" cy="75" r="6" stroke="#ffffff" fill="#ff7143" stroke-width="2"/>
-<circle cx="350" cy="169" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="386" cy="123" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="401" cy="131" r="6" stroke="#ffffff" fill="#ff7143" stroke-width="2"/>
-<circle cx="374" cy="230" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<circle cx="347" cy="291" r="6" stroke="#ffffff" fill="#244bff" stroke-width="2"/>
-<path d="M145 115V60H200M400 60H455V115M455 245V300H400M200 300H145V245" fill="none" stroke="#ffffff" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--bg:#244bff;--ink:#182753;--paper:#fffdf8;--shade:#a9bee8;--blue:#315be5;--soft:#cadaff;--hot:#ff7a42;--rule:#91a3c6;--none:none}@media(prefers-color-scheme:dark){:root{--bg:#364f89;--ink:#131b30;--paper:#e0e6f4;--shade:#8598c3;--blue:#557fe0;--soft:#91b4ff;--hot:#ffa474;--rule:#8994ac;--none:none}}</style>
+<rect x="0" y="0" width="600" height="360" rx="0" stroke="var(--none)" stroke-width="0" fill="var(--bg)"/>
+<defs>
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="10" cy="10" r="1.05" fill="var(--rule)"/>
+</pattern>
+</defs>
+<rect width="600" height="360" fill="url(#p)" opacity=".32"/>
+<path d="M111 102V53H160M439 53H488V102M111 258V307H160M439 307H488V258" stroke="var(--rule)" stroke-width="3" fill="var(--none)" />
+<path d="M310 290L247 171L293 156L337 161L377 183Z" stroke="var(--ink)" stroke-width="2" fill="var(--blue)" />
+<path d="M310 290 254 251 225 211 188 189 164 158" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M310 290 247 171 232 125 220 92 210 68" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M247 171 293 156 289 105 286 67 285 39" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M293 156 337 161 349 116 358 84 364 60" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M337 161 377 183 398 153 412 128 423 109" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M310 290 377 183" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<path d="M310 290 293 156" stroke="var(--soft)" stroke-width="4" fill="var(--none)" />
+<circle cx="310" cy="290" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="254" cy="251" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="225" cy="211" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="188" cy="189" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="164" cy="158" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="247" cy="171" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="232" cy="125" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="220" cy="92" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="210" cy="68" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="293" cy="156" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="289" cy="105" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="286" cy="67" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="285" cy="39" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="337" cy="161" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="349" cy="116" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="358" cy="84" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="364" cy="60" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="377" cy="183" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="398" cy="153" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="412" cy="128" r="5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+<circle cx="423" cy="109" r="7" fill="var(--hot)" stroke="var(--ink)" stroke-width="1.8"/>
 </svg>
