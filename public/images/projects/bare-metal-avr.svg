@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
+<style>@media (prefers-color-scheme:dark){[fill="#97b1ff"]{fill:#98b6ff}[stroke="#97b1ff"]{stroke:#98b6ff}[fill="#ffffff"]{fill:#d4dfff}[stroke="#ffffff"]{stroke:#d4dfff}[fill="#172345"]{fill:#475e9a}[stroke="#172345"]{stroke:#475e9a}[fill="#e6edff"]{fill:#182846}}</style>
 <rect width="600" height="360" fill="#e6edff"/>
 <rect x="172" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
 <rect x="207" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>

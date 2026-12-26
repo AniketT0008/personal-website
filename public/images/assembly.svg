@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
+<style>@media (prefers-color-scheme:dark){[fill="#d0d9f1"]{fill:#293959}[fill="#eef3ff"]{fill:#1e3365}[fill="#244bff"]{fill:#749aff}[stroke="#244bff"]{stroke:#749aff}[stroke="#97b1ff"]{stroke:#6580bc}[fill="#ffffff"]{fill:#d4dfff}[stroke="#ffffff"]{stroke:#d4dfff}[fill="#172345"]{fill:#101d42}[stroke="#172345"]{stroke:#101d42}}</style>
 <defs>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
 <circle cx="9" cy="9" r="1" fill="#d0d9f1"/>

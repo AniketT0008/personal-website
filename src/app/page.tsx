@@ -7,28 +7,18 @@ import { ArrowUpRight, Mail } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
-import { projects } from "@/data/projects";
+import { skillCategories, skillsByCategory } from "@/data/skills";
+import { projects, getTagById } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
-const filters = ["All", "Hardware", "Hackathons", "Algorithms"] as const;
-function projectGroup({ category }: Project) {
-  if (category === "Hackathons") return "Hackathons";
-  if (category === "Software") return "Algorithms";
-  return "Hardware";
-}
-
-const orderedProjects = [...projects].sort((a, b) =>
-  filters.indexOf(projectGroup(a)) - filters.indexOf(projectGroup(b))
-);
+const skills = skillsByCategory();
 const teamEntries = work.filter((entry) => entry.employmentType === "Design Team");
 
 function ProjectCard({
   project,
-  label,
   onOpen,
 }: {
   project: Project;
-  label: string;
   onOpen: (project: Project) => void;
 }) {
   return (
@@ -42,7 +32,7 @@ function ProjectCard({
       </button>
       <p>{project.summary}</p>
       <div className="simple-card-meta">
-        <span>{label}</span>
+        <span>{project.tags.slice(0, 2).map(id => getTagById(id)?.label).filter(Boolean).join(" · ")}</span>
         <span>{project.year}</span>
       </div>
     </article>
@@ -52,26 +42,19 @@ function ProjectCard({
 export default function HomePage() {
   const [activeProject, setActiveProject] = useState<Project | null>(null);
 
-  const [filter, setFilter] = useState<typeof filters[number]>("All");
-  const visible = orderedProjects.filter((project) =>
-    filter === "All" || filter === projectGroup(project)
-  );
-
   return (
-    <div className="simple-home">
-      <section className="simple-hero" id="top">
+    <div className="simple-home" id="top">
+      <section className="simple-hero" id="about" aria-label="About me">
         <div>
           <p className="simple-eyebrow">Engineering I &nbsp;/&nbsp; McMaster University</p>
           <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
           <p className="simple-lede">
             I build robots and write the software that helps them see and move.
-            I’m currently working on computer vision for McMaster’s RoboMaster team.
+            At McMaster, I work on target tracking for RoboMaster and plan thermal image processing for FIRESAT.
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
-            <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
-              GitHub <ArrowUpRight size={16} aria-hidden />
-            </a>
+            <Link className="simple-button" href="/about">More about me</Link>
           </div>
         </div>
         <Image className="assembly" src="/images/assembly.svg" width={600} height={360} priority unoptimized alt="" />
@@ -79,19 +62,25 @@ export default function HomePage() {
 
       <section className="simple-section" id="projects">
         <header className="simple-section-heading project-heading">
-          <h2>Projects <sup>{String(visible.length).padStart(2, "0")}</sup></h2>
-          <div className="filters" role="group" aria-label="Filter projects">
-            {filters.map((item) => (
-              <button type="button" key={item} aria-pressed={filter === item}
-                onClick={() => setFilter(item)}>{item}</button>
-            ))}
-          </div>
+          <h2>Projects <sup>{String(projects.length).padStart(2, "0")}</sup></h2>
         </header>
         <div className="simple-card-grid">
-          {visible.map((project) => (
-            <ProjectCard key={project.id} project={project} label={project.category} onOpen={setActiveProject} />
+          {projects.map((project) => (
+            <ProjectCard key={project.id} project={project} onOpen={setActiveProject} />
           ))}
         </div>
+      </section>
+
+      <section className="simple-section skills-section" id="skills">
+        <h2>Skills</h2>
+        <dl>
+          {skillCategories.map(category => (
+            <div key={category}>
+              <dt>{category}</dt>
+              <dd>{skills[category].map(skill => skill.label).join(" · ")}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section className="simple-section" id="teams">
@@ -122,6 +111,9 @@ export default function HomePage() {
           <a className="simple-button simple-button-primary" href={"mailto:" + siteConfig.email}>
             <Mail size={15} aria-hidden /> Email
           </a>
+          <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
+              GitHub <ArrowUpRight size={16} aria-hidden />
+            </a>
           <a className="simple-button" href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn <ArrowUpRight size={14} aria-hidden />
           </a>

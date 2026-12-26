@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
+<style>@media (prefers-color-scheme:dark){[stroke="#244bff"]{stroke:#749aff}[fill="#e6edff"]{fill:#182846}}</style>
 <rect width="600" height="360" fill="#e6edff"/>
 <path d="M84 230C215 312 216 4 320 137S440 300 516 80" fill="none" stroke="#244bff" stroke-width="2.5"/>
 <path d="M84 227C215 307 216 10 320 141S440 295 516 83" fill="none" stroke="#244bff" stroke-width="2.5"/>

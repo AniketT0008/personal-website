@@ -27,11 +27,21 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#fafaf9", colorScheme: "light" };
+export const viewport: Viewport = { themeColor: "#0c101b", colorScheme: "dark light" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="light">
+    <html lang="en" className="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `
+          try {
+            if (localStorage.getItem("portfolio-theme") === "light") {
+              document.documentElement.className = "light";
+              document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#fafaf9");
+            }
+          } catch {}
+        ` }} />
+      </head>
       <body className={[display.variable, mono.variable, "font-sans", "antialiased", "bg-bg", "text-fg"].join(" ")}>
         <AppShell>{children}</AppShell>
       </body>
