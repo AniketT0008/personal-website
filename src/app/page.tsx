@@ -22,15 +22,6 @@ const orderedProjects = [...projects].sort((a, b) =>
 );
 const teamEntries = work.filter((entry) => entry.employmentType === "Design Team");
 
-const plainButtonStyle = {
-  border: 0,
-  padding: 0,
-  background: "transparent",
-  color: "inherit",
-  font: "inherit",
-  cursor: "pointer",
-} as const;
-
 function ProjectCard({
   project,
   label,
@@ -45,7 +36,6 @@ function ProjectCard({
       <button
         type="button"
         className="simple-card-media"
-        style={plainButtonStyle}
         aria-label={`Open ${project.title} details`}
         onClick={() => onOpen(project)}
       >
@@ -79,7 +69,6 @@ function ProjectCard({
         <button
           className="simple-text-link"
           type="button"
-
           onClick={() => onOpen(project)}
         >
           Details <ArrowUpRight size={14} aria-hidden />
@@ -100,32 +89,22 @@ export default function HomePage() {
   return (
     <div className="simple-home">
       <section className="simple-hero" id="top">
-        <div className="simple-hero-copy">
+        <div>
           <p className="simple-eyebrow">McMaster Engineering I · Hamilton, ON</p>
-          <h1>Aniket Thakur</h1>
+          <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
+        </div>
+        <div className="simple-hero-copy">
           <p className="simple-lede">
             I build robots and write the software that helps them see and move.
-            My latest projects connect computer vision with embedded controllers,
-            from steering a robot with hand gestures to tuning a balancing robot.
+            I work with embedded systems, computer vision and control loops.
           </p>
           <div className="simple-actions">
-            <Link className="simple-button simple-button-primary" href="#projects">Explore projects ↓</Link>
+            <Link className="simple-button simple-button-primary" href="#contact">Get in touch</Link>
             <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
               GitHub <ArrowUpRight size={15} aria-hidden />
             </a>
           </div>
         </div>
-        <figure className="simple-hero-photo">
-          <Image
-            src="/images/projects/gesture-robot.png"
-            alt="ESP32 robot used in the gesture-control project"
-            fill
-            priority
-            sizes="(max-width: 800px) 100vw, 42vw"
-            className="simple-hero-image"
-          />
-          <figcaption>Gesture-Controlled Robot · 2026</figcaption>
-        </figure>
       </section>
 
       <section className="simple-section" id="projects">

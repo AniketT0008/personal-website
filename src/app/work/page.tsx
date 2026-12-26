@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Image from "next/image";
 import {
   projectCategories,
   projects,
@@ -32,16 +31,6 @@ export default function WorkPage() {
         builds<span className="signal">.</span>
       </h1>
 
-      <div className="work-hero relative">
-        <Image
-          src="/images/projects/gesture-robot.gif"
-          alt="Gesture-controlled robot in motion"
-          fill
-          unoptimized
-          className="object-cover"
-          sizes="100vw"
-        />
-      </div>
 
       <div className="mx-auto flex w-full max-w-[92rem] flex-col gap-14">
         <nav

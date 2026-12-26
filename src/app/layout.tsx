@@ -27,11 +27,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#f7f8f6", colorScheme: "light" };
+export const viewport: Viewport = { themeColor: "#090e10", colorScheme: "dark" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="light">
+    <html lang="en" className="dark">
       <body className={[display.variable, mono.variable, "font-sans", "antialiased", "bg-bg", "text-fg"].join(" ")}>
         <AppShell>{children}</AppShell>
       </body>
