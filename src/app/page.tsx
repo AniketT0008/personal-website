@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Mail } from "lucide-react";
+import { ArrowUpRight, Mail, ScanLine, RadioTower, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
@@ -12,6 +12,12 @@ import { projects, getTagById } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
+const icons = [Code2, Aperture, Layers, Cpu];
+const featured = ["gesture-controlled-robot", "portfolio-builder", "competition-robotics"];
+const ordered = [...projects].sort((a, b) =>
+  (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
+  (featured.includes(b.id) ? featured.indexOf(b.id) : featured.length)
+);
 const teamEntries = work.filter((entry) => entry.employmentType === "Design Team");
 
 function ProjectCard({
@@ -40,6 +46,7 @@ function ProjectCard({
 }
 
 export default function HomePage() {
+  const [expanded, setExpanded] = useState(false);
   const [activeProject, setActiveProject] = useState<Project | null>(null);
 
   return (
@@ -54,7 +61,7 @@ export default function HomePage() {
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
-            <Link className="simple-button" href="/about">More about me</Link>
+            <Link className="simple-button" href="#contact"><Mail size={16} aria-hidden /> Get in touch</Link>
           </div>
         </div>
         <Image className="assembly" src="/images/assembly.svg" width={600} height={360} priority unoptimized alt="" />
@@ -62,54 +69,64 @@ export default function HomePage() {
 
       <section className="simple-section" id="projects">
         <header className="simple-section-heading project-heading">
-          <h2>Projects <sup>{String(projects.length).padStart(2, "0")}</sup></h2>
+          <h2>{expanded ? "All projects" : "Selected projects"}</h2>
+          <button className="project-switch" aria-expanded={expanded} aria-controls="project-list"
+            onClick={() => setExpanded(value => !value)}>
+            {expanded ? "Show highlights" : `View all ${projects.length}`} <ChevronDown size={17} aria-hidden />
+          </button>
         </header>
-        <div className="simple-card-grid">
-          {projects.map((project) => (
+        <div className="simple-card-grid" id="project-list">
+          {(expanded ? ordered : ordered.slice(0, 3)).map((project) => (
             <ProjectCard key={project.id} project={project} onOpen={setActiveProject} />
           ))}
         </div>
       </section>
 
-      <section className="simple-section skills-section" id="skills">
-        <h2>Skills</h2>
-        <dl>
-          {skillCategories.map(category => (
-            <div key={category}>
-              <dt>{category}</dt>
-              <dd>{skills[category].map(skill => skill.label).join(" · ")}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
-      <section className="simple-section" id="teams">
-        <header className="simple-section-heading">
+      <div className="profile-grid">
+        <section id="teams">
           <h2>Design teams</h2>
-        </header>
-        <div className="simple-team-list">
-          {teamEntries.map((entry) => (
-            <article className="simple-team-row" key={entry.id}>
-              <div>
-                <p className="simple-kicker">{entry.dateRange}</p>
-                <h3>{entry.role}</h3>
-                <p className="simple-team-name">{entry.company}</p>
-              </div>
-              <p>{entry.description}</p>
-            </article>
-          ))}
-        </div>
-        <Link className="simple-text-link" href="/experience">Education and experience <ArrowUpRight size={14} aria-hidden /></Link>
-      </section>
+          {teamEntries.map(entry => {
+            const isVision = entry.id === "robomaster";
+            const Icon = isVision ? ScanLine : RadioTower;
+            return (
+              <article className="team-feature" key={entry.id}>
+                <span className="team-symbol"><Icon size={24} aria-hidden /></span>
+                <div>
+                  <h3>{entry.company}</h3>
+                  <p className="team-role">{entry.role}</p>
+                  <p>{isVision
+                    ? "I work on the Sentry robot’s vision system, using Python on an Orange Pi to detect and track targets."
+                    : "I’m planning how a high-altitude balloon can process thermal images on board to spot wildfires."}</p>
+                </div>
+              </article>
+            );
+          })}
+          <Link className="simple-text-link" href="/experience">Education and experience <ArrowUpRight size={16} aria-hidden /></Link>
+        </section>
+        <section id="skills">
+          <h2>Skills</h2>
+          <dl>
+            {skillCategories.map((category, index) => {
+              const Icon = icons[index];
+              return (
+                <div key={category} className="skill-line">
+                  <dt><Icon size={18} aria-hidden />{category}</dt>
+                  <dd>{skills[category].map(skill => skill.label).join(" · ")}</dd>
+                </div>
+              );
+            })}
+          </dl>
+        </section>
+      </div>
 
       <section className="simple-contact" id="contact">
         <div>
           <h2>Get in touch</h2>
-          <p>Open to co-ops, design-team work, and collaborations in robotics and embedded systems.</p>
+          <p>I’m looking for co-op opportunities and collaborators in robotics, embedded systems and computer vision.</p>
         </div>
         <div className="simple-actions">
           <a className="simple-button simple-button-primary" href={"mailto:" + siteConfig.email}>
-            <Mail size={15} aria-hidden /> Email
+            <Mail size={15} aria-hidden /> Email me
           </a>
           <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
               GitHub <ArrowUpRight size={16} aria-hidden />

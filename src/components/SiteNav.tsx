@@ -4,10 +4,10 @@ import { Moon, Sun } from "lucide-react";
 import Link from "next/link";
 import { siteConfig } from "@/data/site";
 const links = [
-  { href: "/#about", label: "About" },
+  { href: "/about", label: "About" },
   { href: "/#projects", label: "Projects" },
-  { href: "/#skills", label: "Skills" },
   { href: "/#teams", label: "Teams" },
+  { href: "/#skills", label: "Skills" },
   { href: "/#contact", label: "Contact" },
 ] as const;
 
@@ -16,7 +16,7 @@ function toggleTheme() {
   const theme = root.classList.contains("dark") ? "light" : "dark";
   root.className = theme;
   document.querySelector('meta[name="theme-color"]')?.setAttribute(
-    "content", theme === "dark" ? "#1c1c1f" : "#fafaf9"
+    "content", theme === "dark" ? "#000000" : "#fafaf9"
   );
   try {
     localStorage.setItem("portfolio-theme", theme);
