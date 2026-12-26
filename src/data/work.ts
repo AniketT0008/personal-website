@@ -37,7 +37,7 @@ export const work: WorkEntry[] = [
     companyUrl: "https://www.mcmaster.ca/engineering/",
   },
   {
-    id: "firesat",
+    id: "robomaster",
     company: "MAC RoboMaster",
     role: "Computer Vision Member",
     employmentType: "Design Team",

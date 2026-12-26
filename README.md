@@ -7,7 +7,6 @@ Responsive portfolio focused on robotics, computer vision, embedded systems, and
 - src/app contains the home, work, team experience, skills, about, and contact pages.
 - src/data contains the shared site copy, project catalog, team entries, and skills.
 - public/images/projects contains project media used by the pages.
-- public/resume contains the résumé PDF linked from the site.
 
 ## Run locally
 

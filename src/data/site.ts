@@ -10,7 +10,6 @@ export const siteConfig = {
   location: "Hamilton, ON",
   email: "aniketthakur20008@gmail.com",
   availability: "Open to co-ops, design teams & collabs" as string | null,
-  resumePath: "/resume/Aniket_Thakur_Resume.pdf",
 
   social: {
     linkedin: "https://www.linkedin.com/in/aniket-thakur-551475370/",
