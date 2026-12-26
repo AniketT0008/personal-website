@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#8b9fc4}[stroke="#244bff"]{stroke:#8b9fc4}[stroke="#97b1ff"]{stroke:#69768e}[fill="#ffffff"]{fill:#cccdd1}[stroke="#ffffff"]{stroke:#cccdd1}[fill="#172345"]{fill:#59657a}[stroke="#172345"]{stroke:#59657a}[fill="#eae6ff"]{fill:#2a282f}[fill="#ff7143"]{fill:#cc8769}[stroke="#ff7143"]{stroke:#cc8769}}</style>
+<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#91b4ff}[stroke="#244bff"]{stroke:#91b4ff}[stroke="#97b1ff"]{stroke:#798cb9}[fill="#ffffff"]{fill:#e1e5f2}[stroke="#ffffff"]{stroke:#e1e5f2}[fill="#172345"]{fill:#727db1}[stroke="#172345"]{stroke:#727db1}[fill="#eae6ff"]{fill:#484061}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
 <rect width="600" height="360" fill="#eae6ff"/>
 <path d="M73 183H527M302 51V305" fill="none" stroke="#97b1ff" stroke-width="2"/>
 <path d="M69 180C141 -118 147 421 221 206S305 259 370 187S413 214 536 179" fill="none" stroke="#244bff" stroke-width="5"/>

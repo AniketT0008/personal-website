@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#8b9fc4}[stroke="#244bff"]{stroke:#8b9fc4}[fill="#ffffff"]{fill:#cccdd1}[fill="#172345"]{fill:#a6abba}[stroke="#172345"]{stroke:#a6abba}[fill="#ffe8d9"]{fill:#2d2928}[fill="#ff7143"]{fill:#cc8769}[stroke="#ff7143"]{stroke:#cc8769}}</style>
+<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#91b4ff}[stroke="#244bff"]{stroke:#91b4ff}[fill="#ffffff"]{fill:#e1e5f2}[fill="#172345"]{fill:#d8b4a7}[stroke="#172345"]{stroke:#d8b4a7}[fill="#ffe8d9"]{fill:#513e36}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
 <rect width="600" height="360" fill="#ffe8d9"/>
 <path d="M125 70H461V290H125V126H188V235H357V180H411V125H247V178H301M357 290V235M188 126V70M411 235H461" fill="none" stroke="#172345" stroke-width="9"/>
 <path d="M98 98H217V205H328V151H386" fill="none" stroke="#244bff" stroke-width="6"/>

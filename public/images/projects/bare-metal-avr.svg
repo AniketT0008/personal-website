@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#97b1ff"]{fill:#a5adbb}[stroke="#97b1ff"]{stroke:#a5adbb}[fill="#ffffff"]{fill:#cccdd1}[stroke="#ffffff"]{stroke:#cccdd1}[fill="#172345"]{fill:#59657a}[stroke="#172345"]{stroke:#59657a}[fill="#e6edff"]{fill:#252629}[fill="#ff7143"]{fill:#cc8769}[stroke="#ff7143"]{stroke:#cc8769}}</style>
+<style>@media (prefers-color-scheme:dark){[fill="#97b1ff"]{fill:#b7caff}[stroke="#97b1ff"]{stroke:#b7caff}[fill="#ffffff"]{fill:#e1e5f2}[stroke="#ffffff"]{stroke:#e1e5f2}[fill="#172345"]{fill:#727db1}[stroke="#172345"]{stroke:#727db1}[fill="#e6edff"]{fill:#37435c}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
 <rect width="600" height="360" fill="#e6edff"/>
 <rect x="172" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
 <rect x="207" y="78" width="14" height="204" rx="3" fill="#97b1ff" stroke="#172345" stroke-width="3"/>

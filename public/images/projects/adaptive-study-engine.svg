@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linejoin="round" stroke-linecap="round">
-<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#8b9fc4}[stroke="#244bff"]{stroke:#8b9fc4}[fill="#97b1ff"]{fill:#69768e}[fill="#ffffff"]{fill:#cccdd1}[stroke="#172345"]{stroke:#59657a}[fill="#eae6ff"]{fill:#2a282f}[fill="#ff7143"]{fill:#cc8769}[stroke="#ff7143"]{stroke:#cc8769}}</style>
+<style>@media (prefers-color-scheme:dark){[fill="#244bff"]{fill:#91b4ff}[stroke="#244bff"]{stroke:#91b4ff}[fill="#97b1ff"]{fill:#798cb9}[fill="#ffffff"]{fill:#e1e5f2}[stroke="#172345"]{stroke:#727db1}[fill="#eae6ff"]{fill:#484061}[fill="#ff7143"]{fill:#ffa474}[stroke="#ff7143"]{stroke:#ffa474}}</style>
 <rect width="600" height="360" fill="#eae6ff"/>
 <g transform="rotate(-24 300 250)">
 <rect x="221" y="78" width="158" height="205" rx="6" fill="#97b1ff" stroke="#172345" stroke-width="3"/>
