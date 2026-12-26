@@ -17,10 +17,8 @@ const getProjects = (ids: string[]): Project[] =>
     return project ? [project] : [];
   });
 
-const hardwareProjects = getProjects(["gesture-controlled-robot", "competition-robotics"]);
-const hardwareMentions = getProjects(["pid-self-balancing-robot", "bare-metal-avr"]);
-const hackathonProjects = getProjects(["portfolio-builder", "aurora-ai"]);
-const hackathonMentions = getProjects(["queuemerger", "adaptive-study-engine"]);
+const hardwareProjects = getProjects(["gesture-controlled-robot", "competition-robotics", "pid-self-balancing-robot", "bare-metal-avr"]);
+const hackathonProjects = getProjects(["portfolio-builder", "aurora-ai", "queuemerger", "adaptive-study-engine"]);
 const otherFeaturedProjects = getProjects(["pathfinding-visualizer"]);
 const teamEntries = work.filter((entry) => entry.employmentType === "Design Team");
 
@@ -42,42 +40,19 @@ function ProjectCard({
   label: string;
   onOpen: (project: Project) => void;
 }) {
-  const gallery = project.gallery ?? [];
-  const image = project.thumbnail
-    ? { src: project.thumbnail, alt: project.thumbnailAlt ?? project.title }
-    : gallery[0];
-
   return (
     <article className="simple-card">
-      {project.videoUrl ? (
-        <div className="simple-card-video">
-          <video controls preload="none" playsInline poster={project.videoPoster ?? project.thumbnail}>
-            <source src={project.videoUrl} type="video/mp4" />
-            Your browser does not support the video element.
-          </video>
-        </div>
-      ) : image ? (
-        <div className="simple-card-media">
-          <div className="simple-card-photo">
-            <Image
-              src={image.src}
-              alt={image.alt}
-              fill
-              unoptimized={image.src.endsWith(".gif")}
-              sizes="(max-width: 760px) 100vw, 40vw"
-            />
-          </div>
-        </div>
-      ) : null}
-      {project.videoUrl && gallery.length > 0 && (
-        <div className="simple-card-media">
-          {gallery.slice(0, 2).map((item) => (
-            <div className="simple-card-photo" key={item.src}>
-              <Image src={item.src} alt={item.alt} fill sizes="(max-width: 760px) 100vw, 40vw" />
-            </div>
-          ))}
-        </div>
-      )}
+      <button
+        type="button"
+        className="simple-card-media"
+        style={plainButtonStyle}
+        aria-label={`Open ${project.title} details`}
+        onClick={() => onOpen(project)}
+      >
+        <span className="simple-card-photo">
+          <Image src={project.cover} alt="" fill unoptimized />
+        </span>
+      </button>
       <div className="simple-card-meta">
         <span>{label}</span>
         <span>{project.year}</span>
@@ -111,45 +86,6 @@ function ProjectCard({
         </button>
       </div>
     </article>
-  );
-}
-
-function ProjectMentions({
-  items,
-  onOpen,
-}: {
-  items: Project[];
-  onOpen: (project: Project) => void;
-}) {
-  if (items.length === 0) return null;
-
-  return (
-    <div className="simple-team-list">
-      {items.map((project) => (
-        <button
-          className="simple-team-row"
-          key={project.id}
-          type="button"
-          style={{
-            ...plainButtonStyle,
-            width: "100%",
-            borderTop: 0,
-            borderRight: 0,
-            borderLeft: 0,
-            textAlign: "left",
-          }}
-          onClick={() => onOpen(project)}
-        >
-          <div>
-            <p className="simple-kicker">{project.category} · {project.year}</p>
-            <h3>{project.title}</h3>
-          </div>
-          <p>
-            {project.summary} <span className="simple-text-link" style={{ marginTop: 0 }}>Open details <ArrowUpRight size={14} aria-hidden /></span>
-          </p>
-        </button>
-      ))}
-    </div>
   );
 }
 
@@ -206,8 +142,6 @@ export default function HomePage() {
             <ProjectCard key={project.id} project={project} label={project.category} onOpen={setActiveProject} />
           ))}
         </div>
-        <p className="simple-kicker" style={{ marginTop: "1.35rem", marginBottom: ".2rem" }}>More hardware projects</p>
-        <ProjectMentions items={hardwareMentions} onOpen={setActiveProject} />
       </section>
 
       <section className="simple-section" id="hackathons">
@@ -221,8 +155,6 @@ export default function HomePage() {
             <ProjectCard key={project.id} project={project} label="Hackathon project" onOpen={setActiveProject} />
           ))}
         </div>
-        <p className="simple-kicker" style={{ marginTop: "1.35rem", marginBottom: ".2rem" }}>More hackathon builds</p>
-        <ProjectMentions items={hackathonMentions} onOpen={setActiveProject} />
       </section>
 
       <section className="simple-section" id="other-work">

@@ -70,6 +70,7 @@ export const allTags: ProjectTag[] = [
 
 export type Project = {
   id: string;
+  cover: string;
   title: string;
   summary: string;
   category: ProjectCategory;
@@ -98,6 +99,7 @@ export const projectCategories: ProjectCategory[] = [
 export const projects: Project[] = [
   {
     id: "portfolio-builder",
+    cover: "/images/projects/portfolio-builder.svg",
     title: "ProjectForge AI",
     summary:
       "A live full-stack app that turns GitHub repositories and project files into résumé bullets, interview stories, technical docs, and other career-ready material.",
@@ -120,6 +122,7 @@ export const projects: Project[] = [
   },
   {
     id: "gesture-controlled-robot",
+    cover: "/images/projects/gesture-controlled-robot.svg",
     title: "Gesture-Controlled Robot",
     summary:
       "Hand landmarks and a compact classifier turn webcam gestures into Wi-Fi drive commands for an ESP32 robot.",
@@ -139,6 +142,9 @@ export const projects: Project[] = [
   },
   {
     id: "queuemerger",
+    cover: "/images/projects/queuemerger.svg",
+    thumbnail: "/images/projects/queuemerger.svg",
+    thumbnailAlt: "Three questions merging into one group",
     title: "QueueMerger",
     summary:
       "Groups repeated office-hour questions into root-cause clusters so teaching assistants can resolve common blockers together.",
@@ -157,6 +163,9 @@ export const projects: Project[] = [
   },
   {
     id: "adaptive-study-engine",
+    cover: "/images/projects/adaptive-study-engine.svg",
+    thumbnail: "/images/projects/adaptive-study-engine.svg",
+    thumbnailAlt: "Spaced repetition with increasing intervals between reviews",
     title: "Synapse — Adaptive Study Engine",
     summary:
       "A study app with teacher-led lessons and adaptive review scheduling built around the SM-2 spaced-repetition algorithm.",
@@ -175,6 +184,7 @@ export const projects: Project[] = [
   },
   {
     id: "aurora-ai",
+    cover: "/images/projects/aurora-ai.svg",
     title: "Aurora AI",
     summary:
       "A multi-agent decision-support prototype that compares user-provided context across career, productivity, and lifestyle questions.",
@@ -197,6 +207,7 @@ export const projects: Project[] = [
   },
   {
     id: "pathfinding-visualizer",
+    cover: "/images/projects/pathfinding-visualizer.svg",
     title: "Pathfinding, Side by Side",
     summary:
       "A Pygame comparison of BFS, DFS, A*, and bidirectional variants exploring the same generated maze.",
@@ -217,6 +228,7 @@ export const projects: Project[] = [
   },
   {
     id: "competition-robotics",
+    cover: "/images/projects/competition-robotics.svg",
     title: "Competition Robotics — Maze & Sumo",
     summary:
       "Arduino-based autonomous robot builds: 1st place in Maze and 2nd place in Sumo at FEP.",
@@ -237,12 +249,14 @@ export const projects: Project[] = [
   },
   {
     id: "pid-self-balancing-robot",
+    cover: "/images/projects/pid-self-balancing-robot.svg",
+    thumbnail: "/images/projects/pid-self-balancing-robot.svg",
+    thumbnailAlt: "Tilted robot with a wheel correction arrow",
     title: "PID Self-Balancing Robot",
     summary:
       "ESP32 pitch estimation and live PID tuning for on-bench tests; gearbox backlash and motor mismatch remain to be retested.",
     category: "Robotics",
     tags: ["esp32", "cpp", "pid-control", "robotics"],
-    thumbnailAlt: "Self-balancing robot prototype",
     problem:
       "Estimate pitch and tune a two-wheel balancing controller before evaluating it with matched motors.",
     approach:
@@ -254,6 +268,9 @@ export const projects: Project[] = [
   },
   {
     id: "bare-metal-avr",
+    cover: "/images/projects/bare-metal-avr.svg",
+    thumbnail: "/images/projects/bare-metal-avr.svg",
+    thumbnailAlt: "Microcontroller with a digital pulse",
     title: "Bare-Metal AVR Firmware",
     summary:
       "Register-level embedded C to configure a microcontroller output, build firmware images, and program the board through its serial bootloader.",

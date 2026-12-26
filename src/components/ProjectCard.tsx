@@ -32,21 +32,13 @@ export function ProjectCard({ project, onOpen, className }: ProjectCardProps) {
       aria-label={`Open project: ${project.title}`}
     >
       <div className="relative aspect-[16/9] w-full overflow-hidden bg-bg-muted">
-        {project.thumbnail ? (
-          <Image
-            src={project.thumbnail}
-            alt={project.thumbnailAlt ?? ""}
-            fill
-            sizes="(max-width: 768px) 100vw, 40vw"
-            unoptimized={project.thumbnail.endsWith(".gif")}
-            className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-          />
-        ) : (
-          <div className="project-image-placeholder" aria-label={project.category}>
-            <span>{project.category}</span>
-            <strong>{project.title}</strong>
-          </div>
-        )}
+        <Image
+          src={project.cover}
+          alt=""
+          fill
+          unoptimized
+          className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        />
       </div>
       <div className="p-3.5">
         <div className="flex items-baseline justify-between gap-2">
