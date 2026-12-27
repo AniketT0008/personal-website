@@ -69,7 +69,26 @@ export function ProjectDetails({ project }: { project: Project }) {
   if (project.id === "gesture-controlled-robot") return <GestureStudy />;
   return (
     <div className="overflow-y-auto px-5 py-4 space-y-5">
-      {project.videoUrl ? (
+      {project.id === "stm32-firmware" ? (
+        <section className="bench" aria-label="Hardware validation">
+          <h3>STM32F446RE · Hardware validation</h3>
+          <dl>
+            <div><dt>STATUS replies</dt><dd>10,000</dd></div>
+            <div><dt>Lines checked</dt><dd>90,000</dd></div>
+            <div><dt>Replies / sec</dt><dd>71.7</dd></div>
+          </dl>
+          <p>All nine lines of every reply passed the format and counter checks in a 139.422-second run.</p>
+          <ul>
+            <li>UART overruns <b>0</b></li>
+            <li>RX buffer drops <b>0</b></li>
+            <li>Message queue rejections <b>0</b></li>
+          </ul>
+          <details>
+            <summary>What else did the test cover?</summary>
+            <p>I tested invalid commands, length limits and recovery after oversized input. A final PING confirmed the board was still responding. The counters above describe this run at 115,200 baud.</p>
+          </details>
+        </section>
+      ) : project.videoUrl ? (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg bg-bg-muted">
           <video className="h-full w-full object-contain" controls preload="none" playsInline poster={project.videoPoster}>
             <source src={project.videoUrl} type="video/mp4" />

@@ -248,3 +248,12 @@ html.dark {
 .project-dialog::backdrop { background:rgb(0 0 0 / .7); backdrop-filter:blur(4px); }
 .project-dialog :focus-visible { outline:2px solid var(--signal); outline-offset:2px; }
 @media(max-width:580px) { .project-open { display:grid; } }
+
+.bench { padding:clamp(1rem,3vw,1.5rem); background:var(--signal-dim); border-radius:14px; }
+.bench h3,.bench dt { font:500 .8rem/1.5 var(--font-mono),monospace; }
+.bench dl { display:flex; flex-wrap:wrap; gap:1rem; margin:1.2rem 0; }
+.bench dl div { flex:1 0 7rem; display:flex; flex-direction:column-reverse; }
+.bench dd { color:var(--signal); font-size:clamp(1.6rem,4vw,2.1rem); font-weight:650; letter-spacing:-.04em; }
+.bench p { font-size:1rem; line-height:1.6; margin:.75rem 0; }
+.bench li { display:flex; justify-content:space-between; padding:.45rem 0; border-top:1px solid var(--border-strong); font-size:.92rem; }
+.bench summary { cursor:pointer; color:var(--signal); margin-top:.65rem; font-weight:550; }

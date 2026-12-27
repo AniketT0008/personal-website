@@ -13,7 +13,7 @@ import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
 const icons = [Code2, Aperture, Layers, Cpu];
-const featured = ["gesture-controlled-robot", "portfolio-builder", "competition-robotics"];
+const featured = ["stm32-firmware", "gesture-controlled-robot", "portfolio-builder"];
 const ordered = [...projects].sort((a, b) =>
   (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
   (featured.includes(b.id) ? featured.indexOf(b.id) : featured.length)

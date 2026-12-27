@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--bg:#e6edff;--ink:#182753;--paper:#fffdf8;--shade:#a9bee8;--blue:#315be5;--soft:#cadaff;--hot:#ff7a42;--rule:#91a3c6;--none:none}@media(prefers-color-scheme:dark){:root{--bg:#37435c;--ink:#131b30;--paper:#e0e6f4;--shade:#8598c3;--blue:#557fe0;--soft:#91b4ff;--hot:#ffa474;--rule:#8994ac;--none:none}}</style>
+<rect x="0" y="0" width="600" height="360" rx="0" stroke="var(--none)" stroke-width="0" fill="var(--bg)"/>
+<defs>
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="10" cy="10" r="1.05" fill="var(--rule)"/>
+</pattern>
+</defs>
+<rect width="600" height="360" fill="url(#p)" opacity=".32"/>
+<g transform="translate(300 180) rotate(-12)" stroke="var(--ink)" stroke-width="2.5">
+<rect x="-188" y="-112" width="376" height="232" rx="13" fill="var(--ink)"/>
+<rect x="-188" y="-120" width="376" height="232" rx="13" fill="var(--paper)"/>
+<rect x="-171" y="-105" width="342" height="19" rx="3" fill="var(--ink)"/>
+<rect x="-165" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-149" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-133" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-117" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-101" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-85" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-69" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-53" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-37" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-21" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-5" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="11" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="27" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="43" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="59" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="75" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="91" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="107" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="123" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="139" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="155" y="-101" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-171" y="80" width="342" height="19" rx="3" fill="var(--ink)"/>
+<rect x="-165" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-149" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-133" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-117" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-101" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-85" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-69" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-53" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-37" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-21" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-5" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="11" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="27" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="43" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="59" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="75" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="91" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="107" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="123" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="139" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="155" y="84" width="10" height="10" rx="1" fill="var(--hot)"/>
+<rect x="-197" y="-32" width="52" height="52" rx="3" fill="var(--shade)"/>
+<rect x="-195" y="-26" width="9" height="40" rx="3" fill="var(--ink)"/>
+<rect x="-129" y="-34" width="52" height="52" rx="3" fill="var(--blue)"/>
+<g transform="translate(43 -4) rotate(0)">
+<rect x="-42" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-32" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-22" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-12" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-2" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="8" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="18" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="28" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="38" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+</g>
+<g transform="translate(43 -4) rotate(90)">
+<rect x="-42" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-32" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-22" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-12" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-2" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="8" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="18" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="28" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="38" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+</g>
+<g transform="translate(43 -4) rotate(180)">
+<rect x="-42" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-32" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-22" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-12" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-2" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="8" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="18" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="28" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="38" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+</g>
+<g transform="translate(43 -4) rotate(270)">
+<rect x="-42" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-32" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-22" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-12" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="-2" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="8" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="18" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="28" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+<rect x="38" y="42" width="5" height="18" rx="0" fill="var(--shade)"/>
+</g>
+<rect x="-4" y="-51" width="94" height="94" rx="5" fill="var(--ink)"/>
+<rect x="9" y="-38" width="68" height="68" rx="4" fill="var(--blue)"/>
+<path d="M17 2h13v-16h14V2h14v-16h11" fill="none" stroke="var(--paper)" stroke-width="4"/>
+<rect x="-130" y="-60" width="19" height="12" rx="3" fill="var(--shade)"/>
+<rect x="-130" y="45" width="19" height="12" rx="3" fill="var(--shade)"/>
+<rect x="-99" y="-60" width="19" height="12" rx="3" fill="var(--shade)"/>
+<rect x="-99" y="45" width="19" height="12" rx="3" fill="var(--shade)"/>
+<rect x="130" y="-60" width="19" height="12" rx="3" fill="var(--shade)"/>
+<rect x="130" y="45" width="19" height="12" rx="3" fill="var(--shade)"/>
+<circle cx="144" cy="-29" r="17" fill="var(--shade)"/>
+<circle cx="144" cy="-29" r="11" fill="var(--hot)"/>
+<circle cx="144" cy="20" r="17" fill="var(--shade)"/>
+<circle cx="144" cy="20" r="11" fill="var(--blue)"/>
+</g>
+</svg>

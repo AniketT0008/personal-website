@@ -4,6 +4,7 @@
  */
 
 export type ProjectCategory =
+  | "Embedded systems"
   | "Robotics"
   | "Computer Vision"
   | "Software"
@@ -45,6 +46,8 @@ export const allTags: ProjectTag[] = [
   { id: "esp32", label: "ESP32", category: "Embedded" },
   { id: "arduino", label: "Arduino", category: "Embedded" },
   { id: "cpp", label: "C/C++", category: "Embedded" },
+  { id: "stm32", label: "STM32", category: "Embedded" },
+  { id: "uart", label: "UART", category: "Embedded" },
   { id: "embedded-c", label: "Embedded C", category: "Embedded" },
   { id: "pid-control", label: "PID control", category: "Embedded" },
   { id: "python", label: "Python", category: "Vision & AI" },
@@ -92,6 +95,7 @@ export type Project = {
 };
 
 export const projectCategories: ProjectCategory[] = [
+  "Embedded systems",
   "Robotics",
   "Computer Vision",
   "Software",
@@ -264,21 +268,17 @@ export const projects: Project[] = [
     year: "2026",
   },
   {
-    id: "bare-metal-avr",
+    id: "stm32-firmware",
     privateSource: true,
-    cover: "/images/projects/bare-metal-avr.svg",
-    thumbnail: "/images/projects/bare-metal-avr.svg",
-    thumbnailAlt: "Microcontroller board with a square wave",
-    title: "Bare-Metal AVR Firmware",
-    summary: "Register-level C on the ATmega328P for LED output, button input and timer polling.",
-    category: "Robotics",
-    tags: ["cpp", "embedded-c"],
-    problem:
-      "Understand the path from a register-level change to firmware running on a microcontroller.",
-    approach:
-      "I configured GPIO registers for an LED and a button, then used Timer1 polling to control timing. I built the firmware as an ELF file and flashed the Intel HEX image through the bootloader.",
-    learned:
-      "With a delay loop, the CPU waits for the next blink. Polling a timer flag lets the main loop check other inputs between ticks.",
+    featured: true,
+    cover: "/images/projects/stm32-firmware.svg",
+    title: "STM32 Custom Firmware",
+    summary: "I built an interrupt-driven UART interface in C and wrote a Python test suite that checked 10,000 replies on an STM32F446RE.",
+    category: "Embedded systems",
+    tags: ["embedded-c", "uart", "stm32", "python"],
+    problem: "A missing PONG didn’t tell me whether the board had lost a byte or my test script had read a heartbeat instead.",
+    approach: "I configured USART2 at 115,200 baud using the STM32 registers. Interrupt handlers move bytes through circular buffers, while the main loop parses commands. I added separate counters for hardware overruns, dropped bytes and rejected messages.",
+    learned: "On my Windows setup, a PING reached the board during an automatic XOFF pause. I moved flow control into the Python receiver thread. In a controlled retest, the board received zero bytes during the pause and PONG arrived after 4.453 seconds.",
     year: "2026",
   },
 ];

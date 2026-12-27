@@ -51,6 +51,7 @@ export const skills: Skill[] = [
   { id: "inventor", label: "Autodesk Inventor", category: "Software" },
   { id: "fusion", label: "Fusion 360", category: "Software" },
   // Robotics and embedded systems
+  { id: "stm32", label: "STM32", category: "Robotics & embedded" },
   { id: "esp32", label: "ESP32", category: "Robotics & embedded" },
   { id: "arduino", label: "Arduino", category: "Robotics & embedded" },
   { id: "embedded-c", label: "Embedded C", category: "Robotics & embedded" },
