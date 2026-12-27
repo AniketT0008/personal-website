@@ -13,7 +13,7 @@ export type WorkEntry = {
     | "Part-time"
     | "Contract"
     | "Research"
-    | "Design Team"
+    | "Student organization"
     | "Volunteer"
     | "Education";
   dateRange: string;
@@ -37,23 +37,12 @@ export const work: WorkEntry[] = [
     companyUrl: "https://www.mcmaster.ca/engineering/",
   },
   {
-    id: "robomaster",
-    company: "MAC RoboMaster",
-    role: "Computer Vision Member",
-    employmentType: "Design Team",
-    dateRange: "Sep 2026 — present",
+    id: "ieee",
+    company: "IEEE McMaster",
+    role: "Student involvement",
+    employmentType: "Student organization",
+    dateRange: "Current",
     location: "Hamilton, ON",
-    description:
-      "Contributing to the Python vision stack on an Orange Pi for object detection and target tracking on the team's autonomous Sentry robot.",
-  },
-  {
-    id: "firesat",
-    company: "AIAA McMaster FIRESAT",
-    role: "Edge AI Member",
-    employmentType: "Design Team",
-    dateRange: "Sep 2026 — present",
-    location: "Hamilton, ON",
-    description:
-      "Scoping software for a high-altitude balloon wildfire-detection payload, including preprocessing dual-LWIR and broadband thermal inputs, onboard inference, health monitoring, and downlink. Model adaptation remains unvalidated.",
+    description: "I’m involved with IEEE at McMaster. My interests include embedded systems, electronics and robotics.",
   },
 ];

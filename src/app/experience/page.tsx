@@ -2,7 +2,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { work } from "@/data/work";
 
 export const metadata = pageMetadata("/experience", "Experience",
-  "Explore Aniket Thakur’s McMaster engineering education and his roles with MAC RoboMaster and AIAA McMaster FIRESAT."
+  "Explore Aniket Thakur’s McMaster engineering education and involvement with IEEE McMaster."
 );
 
 export default function ExperiencePage() {

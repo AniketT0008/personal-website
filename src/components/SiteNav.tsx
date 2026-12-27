@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/site";
 const links = [
   { href: "/about", label: "About" },
   { href: "/#projects", label: "Projects" },
-  { href: "/#teams", label: "Teams" },
+  { href: "/#teams", label: "IEEE" },
   { href: "/#skills", label: "Skills" },
   { href: "/#contact", label: "Contact" },
 ] as const;

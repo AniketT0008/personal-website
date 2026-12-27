@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { GestureStudy } from "./GestureStudy";
 import Image from "next/image";
 
 import { ExternalLink, X } from "lucide-react";
@@ -65,6 +66,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 }
 
 export function ProjectDetails({ project }: { project: Project }) {
+  if (project.id === "gesture-controlled-robot") return <GestureStudy />;
   return (
     <div className="overflow-y-auto px-5 py-4 space-y-5">
       {project.videoUrl ? (

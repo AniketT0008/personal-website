@@ -1,0 +1,34 @@
+.gesture-study { container-type: inline-size; font-size:1rem; line-height:1.65; color:var(--fg-muted); }
+.gesture-study section { margin-top:1.6rem; border-top:1px solid var(--border); padding:1.5rem 0 .25rem; }
+.gesture-study h3 { font-size:1.4rem; color:var(--fg); font-weight:650; line-height:1.24; letter-spacing:-.035em; }
+.gesture-study p { margin:.85rem 0; }
+.gesture-study a,.gesture-study summary { color:var(--signal); font-size:.94rem; font-weight:550; cursor:pointer; }
+.gesture-study a,.gs-links,.gs-switch { display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; }
+.gs-links { gap:1.2rem; margin-top:1rem; }
+.gs-clips,.gs-net,.gs-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+.gs-clips video { width:100%; aspect-ratio:3/2; object-fit:contain; background:#090909; border-radius:10px; }
+.gs-clips figcaption { font-size:.85rem; margin-top:.4rem; }
+.gs-net,.gs-stats { grid-template-columns:repeat(3,1fr); margin:1.3rem 0; font-size:.84rem; line-height:1.35; }
+.gs-net { grid-template-columns:repeat(4,1fr); background:var(--signal-dim); padding:1.1rem .25rem; text-align:center; border-radius:10px; }
+.gs-net div { position:relative; }
+.gs-net svg { position:absolute; right:-14px; top:28%; }
+.gesture-study strong { display:block; font-size:1.6rem; color:var(--signal); letter-spacing:-.04em; }
+.gs-switch { margin:1rem 0; }
+.gs-switch button { padding:.4rem .7rem; font-size:.88rem; border-radius:6px; }
+.gs-switch [aria-pressed=true],.gs-hit { background:var(--signal-dim); color:var(--signal); font-weight:600; }
+.gs-bar { display:grid; grid-template-columns:5rem 1fr 2rem; align-items:center; gap:.8rem; font-size:.9rem; margin:.45rem 0; font-variant-numeric:tabular-nums; }
+.gs-bar i { display:block; height:.65rem; background:var(--signal); border-radius:3px; }
+.gs-table, .gesture-study details { overflow:auto; }
+.gesture-study table { width:100%; margin:1rem 0; font-size:.86rem; text-align:left; }
+.gs-table table { text-align:center; }
+.gesture-study :is(td,th) { padding:.45rem .25rem; border-bottom:1px solid var(--border); }
+.gesture-study caption { text-align:left; padding-bottom:.5rem; }
+.gs-path { margin:1.3rem 0 1.3rem .4rem; border-left:1px solid var(--border-strong); }
+.gs-path li { position:relative; margin:1rem 0; padding-left:1.25rem; }
+.gs-path li::before { content:""; position:absolute; left:-5px; top:.52rem; width:9px; height:9px; border-radius:50%; background:var(--signal); }
+.gs-path b { display:block; color:var(--fg); }
+@container (max-width:510px) {
+  .gs-clips { grid-template-columns:1fr; }
+  .gs-net,.gs-stats,.gesture-study table { font-size:.75rem; }
+  .gesture-study strong { font-size:1.3rem; }
+}

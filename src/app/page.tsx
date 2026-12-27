@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Mail, ScanLine, RadioTower, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
+import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
@@ -18,7 +18,7 @@ const ordered = [...projects].sort((a, b) =>
   (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
   (featured.includes(b.id) ? featured.indexOf(b.id) : featured.length)
 );
-const teamEntries = work.filter((entry) => entry.employmentType === "Design Team");
+const teamEntries = work.filter((entry) => entry.employmentType === "Student organization");
 
 function ProjectCard({
   project,
@@ -46,7 +46,7 @@ function ProjectCard({
       <p>{project.summary}</p>
       <div className="simple-card-meta">
         <span>{project.tags.slice(0, 2).map(id => getTagById(id)?.label).filter(Boolean).join(" · ")}</span>
-        <span>{project.year}</span>
+        <span>{project.id === "gesture-controlled-robot" ? "61/61 validation" : project.year}</span>
       </div>
     </article>
   );
@@ -73,7 +73,7 @@ export default function HomePage() {
           <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
           <p className="simple-lede">
             I build robots and write the software that helps them see and move.
-            At McMaster, I work on target tracking for RoboMaster and plan thermal image processing for FIRESAT.
+            I’m an Engineering I co-op student at McMaster and part of IEEE McMaster.
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
@@ -100,23 +100,16 @@ export default function HomePage() {
 
       <div className="profile-grid">
         <section id="teams">
-          <h2>Design teams</h2>
-          {teamEntries.map(entry => {
-            const isVision = entry.id === "robomaster";
-            const Icon = isVision ? ScanLine : RadioTower;
-            return (
-              <article className="team-feature" key={entry.id}>
-                <span className="team-symbol"><Icon size={24} aria-hidden /></span>
-                <div>
-                  <h3>{entry.company}</h3>
-                  <p className="team-role">{entry.role}</p>
-                  <p>{isVision
-                    ? "I work on the Sentry robot’s vision system, using Python on an Orange Pi to detect and track targets."
-                    : "I’m planning how a high-altitude balloon can process thermal images on board to spot wildfires."}</p>
-                </div>
-              </article>
-            );
-          })}
+          <h2>Campus involvement</h2>
+          {teamEntries.map(entry => (
+            <article className="team-feature" key={entry.id}>
+              <span className="team-symbol"><CircuitBoard size={24} aria-hidden /></span>
+              <div>
+                <h3>{entry.company}</h3>
+                <p>{entry.description}</p>
+              </div>
+            </article>
+          ))}
           <Link className="simple-text-link" href="/experience">Education and experience <ArrowUpRight size={16} aria-hidden /></Link>
         </section>
         <section id="skills">

@@ -125,7 +125,7 @@ export const projects: Project[] = [
     id: "gesture-controlled-robot",
     cover: "/images/projects/gesture-controlled-robot.svg",
     title: "Gesture-Controlled Robot",
-    summary: "A webcam tracks hand gestures and sends steering commands to an ESP32 robot.",
+    summary: "I trained a neural network to recognize five hand gestures and steer a two-wheel ESP32 robot over Wi-Fi.",
     category: "Computer Vision",
     tags: ["python", "mediapipe", "opencv", "esp32", "robotics", "wifi-control"],
     featured: true,
