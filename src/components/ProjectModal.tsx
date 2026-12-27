@@ -73,19 +73,19 @@ export function ProjectDetails({ project }: { project: Project }) {
         <section className="bench" aria-label="Hardware validation">
           <h3>STM32F446RE · Hardware validation</h3>
           <dl>
-            <div><dt>STATUS replies</dt><dd>10,000</dd></div>
-            <div><dt>Lines checked</dt><dd>90,000</dd></div>
-            <div><dt>Replies / sec</dt><dd>71.7</dd></div>
+            <div><dt>Runs passed</dt><dd>2 of 3</dd></div>
+            <div><dt>Commands per run</dt><dd>10,000</dd></div>
+            <div><dt>Lines per full run</dt><dd>90,000</dd></div>
           </dl>
-          <p>All nine lines of every reply passed the format and counter checks in a 139.422-second run.</p>
+          <p>I wrote the firmware and the Python validation client. Each STATUS reply contains nine lines. I checked both the format and the board’s error counters.</p>
           <ul>
-            <li>UART overruns <b>0</b></li>
-            <li>RX buffer drops <b>0</b></li>
-            <li>Message queue rejections <b>0</b></li>
+            <li>Original run <b>Pass · 139.093 s</b></li>
+            <li>First repeat <b>Failed at reply 5,967</b></li>
+            <li>Second repeat <b>Pass · 138.563 s</b></li>
           </ul>
           <details>
-            <summary>What else did the test cover?</summary>
-            <p>I tested invalid commands, length limits and recovery after oversized input. A final PING confirmed the board was still responding. The counters above describe this run at 115,200 baud.</p>
+            <summary>What happened on the first repeat?</summary>
+            <p>The first 5,966 replies passed. Reply 5,967 had all nine lines, but reported 70 receive drops. The later ERRORS query showed 290 drops, zero UART overruns and zero rejected messages. Both successful runs finished with all three error counters at zero.</p>
           </details>
         </section>
       ) : project.videoUrl ? (
@@ -131,8 +131,29 @@ export function ProjectDetails({ project }: { project: Project }) {
         })}
       </div>
 
+      {project.category === "Hackathons" && (
+        <Section title="Team hackathon">I worked on this prototype with a team. We used AI to generate the implementation.</Section>
+      )}
+      {project.id === "pid-self-balancing-robot" && (
+        <Section title="My contribution">I assembled the chassis, wired the IMU, ESP32 and motor driver, and troubleshot the hardware. AI generated the control firmware. The robot does not balance reliably.</Section>
+      )}
       <Section title="Problem">{project.problem}</Section>
       <Section title="Approach">{project.approach}</Section>
+      {project.id === "pid-self-balancing-robot" && (
+        <section className="bench">
+          <h3>How the controller responds</h3>
+          <p>Pitch error = target angle − measured angle. The firmware adds three corrections and limits the output to ±255 before driving the wheels.</p>
+          <ul>
+            <li><span><b>P · Current tilt</b><br />A larger angle error calls for a stronger correction.</span></li>
+            <li><span><b>I · Persistent tilt</b><br />The controller accumulates error over time and clamps the accumulator to ±50.</span></li>
+            <li><span><b>D · Rate of change</b><br />The error slope provides damping but can amplify noisy readings.</span></li>
+          </ul>
+          <details>
+            <summary>How I’d evaluate the tuning</summary>
+            <p>I’d log pitch and motor commands for the same starting tilt, change one gain at a time and compare overshoot, settling time and saturation. The serial interface supports changing gains. I haven’t established a stable set of gains.</p>
+          </details>
+        </section>
+      )}
       <Section title="What I learned">{project.learned}</Section>
 
       {project.gallery && project.gallery.length > 0 && (

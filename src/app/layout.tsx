@@ -13,14 +13,14 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   alternates: { canonical: "/" },
   metadataBase: new URL(siteConfig.url),
-  openGraph: {
+  openGraph: { images: [{ url: "/social/portfolio.png", width: 1200, height: 630 }],
     title: siteConfig.title,
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
     type: "website",
   },
-  twitter: {
+  twitter: { images: ["/social/portfolio.png"],
     card: "summary_large_image",
     title: siteConfig.title,
     description: siteConfig.description,

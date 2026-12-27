@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
+import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, Layers, Aperture, ChevronDown, DraftingCompass, Cog } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { work } from "@/data/work";
 import { skillCategories, skillsByCategory } from "@/data/skills";
@@ -11,8 +11,8 @@ import { projects, getTagById, getProjectById } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
-const icons = [Code2, Aperture, Layers, Cpu];
-const featured = ["stm32-firmware", "gesture-controlled-robot", "portfolio-builder"];
+const icons = [Code2, Cpu, Cog, Aperture, DraftingCompass, Layers];
+const featured = ["stm32-firmware", "gesture-controlled-robot", "competition-robotics"];
 const ordered = [...projects].sort((a, b) =>
   (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
   (featured.includes(b.id) ? featured.indexOf(b.id) : featured.length)
@@ -44,8 +44,8 @@ function ProjectCard({
       </a>
       <p>{project.summary}</p>
       <div className="simple-card-meta">
-        <span>{project.tags.slice(0, 2).map(id => getTagById(id)?.label).filter(Boolean).join(" · ")}</span>
-        <span>{project.id === "gesture-controlled-robot" ? "61/61 validation" : project.year}</span>
+        <span>{project.category === "Hackathons" ? "Team hackathon" : project.tags.slice(0, 2).map(id => getTagById(id)?.label).filter(Boolean).join(" · ")}</span>
+        <span>{project.id === "gesture-controlled-robot" ? "61/61 held-out samples" : project.year}</span>
       </div>
     </article>
   );
@@ -72,7 +72,7 @@ export default function HomePage() {
           <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
           <p className="simple-lede">
             I build robots and write the software that helps them see and move.
-            I’m an Engineering I co-op student at McMaster and part of IEEE McMaster.
+            I’m a first-year engineering co-op student at McMaster University. My focus is embedded systems and computer vision.
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
@@ -97,8 +97,8 @@ export default function HomePage() {
         </div>
         {expanded && (
           <div className="mt-10 flex justify-center">
-            <Link className="simple-button" href="/contact" aria-label="View more — contact Aniket">
-              View more <ArrowUpRight size={16} aria-hidden />
+            <Link className="simple-button" href="/contact" aria-label="Get in touch about more projects">
+              Want to see more? Get in touch <ArrowUpRight size={16} aria-hidden />
             </Link>
           </div>
         )}

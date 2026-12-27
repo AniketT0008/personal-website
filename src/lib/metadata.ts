@@ -7,7 +7,7 @@ export function pageMetadata(path: string, label: string, description: string): 
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, siteName: siteConfig.name, type: "website" },
-    twitter: { card: "summary", title, description },
+    openGraph: { images: [{ url: "/social/portfolio.png", width: 1200, height: 630 }], title, description, url: path, siteName: siteConfig.name, type: "website" },
+    twitter: { images: ["/social/portfolio.png"], card: "summary_large_image", title, description },
   };
 }

@@ -1,17 +1,21 @@
-# Aniket Thakur — Portfolio
+# Aniket Thakur — Engineering portfolio
 
-Responsive portfolio focused on robotics, computer vision, embedded systems, and applied AI.
+[Live portfolio](https://aniketthakur.vercel.app) · [STM32 validation](https://aniketthakur.vercel.app/projects/stm32-firmware) · [Gesture-controlled robot](https://aniketthakur.vercel.app/projects/gesture-controlled-robot)
 
-## Project structure
+A Next.js and TypeScript portfolio for embedded firmware, robotics and team hackathon projects. Each project has a shareable route and a keyboard-accessible dialog. The site supports light and dark mode.
 
-- src/app contains the home, work, team experience, skills, about, and contact pages.
-- src/data contains the shared site copy, project catalog, team entries, and skills.
-- public/images/projects contains project media used by the pages.
+## Local development
 
-## Run locally
+Use Node 22. Run `npm ci`, then `npm run dev` and open http://localhost:3000. The build fetches Google Fonts.
 
-Install dependencies with npm install, then start the development server with npm run dev. The app uses Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+## Content
 
-## Review before publishing
+- Edit projects in `src/data/projects.ts` and featured order in `src/app/page.tsx`.
+- Store artwork and recordings under `public/images` and `public/videos`. Supply a 1200 × 630 PNG in `public/social` named after each project ID.
+- Project routes and the sitemap use the catalog. The STM32 case study shares bench results only. Firmware stays in a separate private repository.
 
-This is the refreshed source for the public personal-website repository. The production Vercel project is not linked to it yet. Deploy a preview first, then review team descriptions and active project status before promoting a production build.
+## Checks and release
+
+Run `npm run build` and `node scripts/check-portfolio.mjs`. The checks inspect generated pages, internal links, media paths and social images. Before release, test the expanded project list, dialogs, theme switch and Contact page at desktop and phone widths.
+
+The production Vercel project is `aniketthakur`. The separate GitHub preview deployment does not establish that the production domain is current. Verify the public site against the release commit after deploying.

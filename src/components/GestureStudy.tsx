@@ -13,6 +13,7 @@ export function GestureStudy() {
   const [matrix, setMatrix] = useState(false);
   return (
     <div className="gesture-study overflow-y-auto px-5 py-4">
+      <p><b>My contribution.</b> I designed the system architecture, wired the ESP32 and motor driver, assembled the chassis and troubleshot the hardware. AI generated the Python software and ESP32 firmware.</p>
       <div className="gs-clips">
         {[
           ["gesture-robot", "Robot in motion"],
@@ -34,7 +35,7 @@ export function GestureStudy() {
 
       <section>
         <h3>Why left and right were getting mixed up</h3>
-        <p>My first classifier used MobileNetV2 on photos. It confused a thumb pointing left with one pointing right. I switched to tracking where the thumb sits relative to the wrist and fingers.</p>
+        <p>The first classifier used MobileNetV2 on photos. It confused a thumb pointing left with one pointing right. The revised pipeline tracks where the thumb sits relative to the wrist and fingers.</p>
         <p>OpenCV reads the webcam. MediaPipe returns 21 hand landmarks, each with x, y and z coordinates. That gives the classifier 63 numbers per sample.</p>
         <div className="gs-net" aria-label="Neural network layers">
           {["Input", "Hidden 1", "Hidden 2", "Output"].map((label, i) => (
@@ -46,7 +47,7 @@ export function GestureStudy() {
 
       <section>
         <h3>How the classifier performed</h3>
-        <p>I trained on 242 samples and held out 61 using a stratified 80/20 split with seed 42. A repeat run correctly classified all 61, including 13 left and 12 right gestures.</p>
+        <p>The training script uses 242 samples and holds out 61 using a stratified 80/20 split with seed 42. A repeat run correctly classified all 61, including 13 left and 12 right gestures.</p>
         <div className="gs-switch" role="group" aria-label="Evaluation view">
           <button aria-pressed={!matrix} onClick={() => setMatrix(false)}>Dataset</button>
           <button aria-pressed={matrix} onClick={() => setMatrix(true)}>Confusion matrix</button>
@@ -73,7 +74,7 @@ export function GestureStudy() {
         <h3>From a gesture to motor movement</h3>
         <ol className="gs-path">
           <li><b>Laptop · Python</b> A capture thread reads the webcam while the classifier predicts forward, backward, left, right or stop.</li>
-          <li><b>Command filter</b> I discard predictions below 70% confidence. Three of the last five predictions must agree before I send a command.</li>
+          <li><b>Command filter</b> The controller discards predictions below 70% confidence. Three of the last five predictions must agree before it sends a command.</li>
           <li><b>Wi-Fi · TCP</b> A worker thread sends the command. A 300 ms cooldown limits repeats of the same command. A change in direction can go through immediately after the vote.</li>
           <li><b>ESP32 → L298N → two geared DC motors</b> The ESP32 sets direction and speed for each wheel. A front caster supports the chassis.</li>
         </ol>

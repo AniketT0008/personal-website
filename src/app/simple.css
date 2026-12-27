@@ -257,3 +257,15 @@ html.dark {
 .bench p { font-size:1rem; line-height:1.6; margin:.75rem 0; }
 .bench li { display:flex; justify-content:space-between; padding:.45rem 0; border-top:1px solid var(--border-strong); font-size:.92rem; }
 .bench summary { cursor:pointer; color:var(--signal); margin-top:.65rem; font-weight:550; }
+
+.simple-card-meta { flex-wrap:wrap; }
+.bench li { gap:.75rem; flex-wrap:wrap; }
+@media (min-width:971px) {
+  .profile-grid { grid-template-columns: .82fr 1.18fr; }
+  #skills dl { display:grid; grid-template-columns:1fr 1fr; gap:1.35rem; }
+  #skills .skill-line { margin:0; }
+  #skills dd { padding-left:0; }
+}
+@media (max-width:420px) {
+  .simple-nav-links { font-size:.78rem; gap:.25rem; }
+}

@@ -17,8 +17,8 @@ export function generateMetadata({ params }: Props): Metadata {
   const url = `/projects/${project.id}`;
   return {
     title, description: project.summary, alternates: { canonical: url },
-    openGraph: { title, description: project.summary, url },
-    twitter: { card: "summary", title, description: project.summary },
+    openGraph: { images: [{ url: `/social/${project.id}.png`, width: 1200, height: 630 }], title, description: project.summary, url },
+    twitter: { images: [`/social/${project.id}.png`], card: "summary_large_image", title, description: project.summary },
   };
 }
 

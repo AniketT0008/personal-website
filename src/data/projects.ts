@@ -110,7 +110,6 @@ export const projects: Project[] = [
     summary: "Turns GitHub repositories into technical documentation and interview stories.",
     category: "Hackathons",
     tags: ["nextjs", "typescript", "tailwind", "supabase", "gemini"],
-    featured: true,
     thumbnail: "/images/projects/projectforge-demo.gif",
     thumbnailAlt: "ProjectForge AI product demo",
     videoUrl: "/videos/projectforge-demo.mp4",
@@ -118,7 +117,7 @@ export const projects: Project[] = [
     problem:
       "Turning raw project files and repositories into clear career materials is slow and inconsistent.",
     approach:
-      "Built project workspaces and tunable generation flows with Next.js, Supabase, and Gemini.",
+      "The team prototype uses project workspaces and tunable generation flows with Next.js, Supabase, and Gemini.",
     learned:
       "GitHub OAuth required a server-side PKCE flow. The app now runs with Supabase authentication and saved generations.",
     githubUrl: "https://github.com/AniketT0008/portfolio-builder",
@@ -127,12 +126,12 @@ export const projects: Project[] = [
   },
   {
     id: "gesture-controlled-robot",
+    featured: true,
     cover: "/images/projects/gesture-controlled-robot.svg",
     title: "Gesture-Controlled Robot",
-    summary: "I trained a neural network to recognize five hand gestures and steer a two-wheel ESP32 robot over Wi-Fi.",
+    summary: "I designed the vision-to-motor architecture and built an ESP32 robot that responds to five hand gestures over Wi-Fi.",
     category: "Computer Vision",
     tags: ["python", "mediapipe", "opencv", "esp32", "robotics", "wifi-control"],
-    featured: true,
     thumbnail: "/images/projects/gesture-robot.png",
     thumbnailAlt: "Robot controlled by hand gestures",
     problem:
@@ -153,11 +152,10 @@ export const projects: Project[] = [
     summary: "Groups repeated office-hour questions so one explanation can help several students.",
     category: "Hackathons",
     tags: ["python", "clustering"],
-    featured: true,
     problem:
       "A busy help queue can hide the same underlying question repeated by many students.",
     approach:
-      "Built a queue-compression tool that organizes individual requests into shared root-cause groups for TA review.",
+      "The team built a queue-compression tool that organizes individual requests into shared root-cause groups for TA review.",
     learned:
       "A clear view of repeated blockers helps a TA prioritize explanations that unblock more than one student.",
     githubUrl: "https://github.com/AniketT0008/QueueMerger",
@@ -173,11 +171,10 @@ export const projects: Project[] = [
     summary: "Schedules study sessions based on how well you remember each lesson.",
     category: "Hackathons",
     tags: ["javascript", "sm2", "learning"],
-    featured: true,
     problem:
       "A fixed review schedule does not adapt to what a student remembers from one lesson to the next.",
     approach:
-      "Combined teacher mode and lesson-based course decks with SM-2 review intervals.",
+      "The team combined teacher mode and lesson-based course decks with SM-2 review intervals.",
     learned:
       "Separating lesson teaching from later recall practice makes the review loop easier to understand and tune.",
     githubUrl: "https://github.com/AniketT0008/adaptive-study-engine",
@@ -191,7 +188,6 @@ export const projects: Project[] = [
     summary: "Compares recommendations from multiple AI agents using the same personal context.",
     category: "Hackathons",
     tags: ["python", "fastapi", "gemini", "opencv"],
-    featured: true,
     thumbnail: "/images/projects/aurora-ai-demo.gif",
     thumbnailAlt: "Aurora AI onboarding and decision-support demo",
     videoUrl: "/videos/aurora-ai-demo.mp4",
@@ -199,7 +195,7 @@ export const projects: Project[] = [
     problem:
       "Open-ended chat answers can be difficult to compare when a decision has several competing constraints.",
     approach:
-      "Built a FastAPI prototype with specialist agents and structured responses, using user-provided context.",
+      "The team built a FastAPI prototype with specialist agents and structured responses, using user-provided context.",
     learned:
       "Structured outputs make it easier to review how a prototype reached its recommendation; this remains a decision-support experiment.",
     githubUrl: "https://github.com/AniketT0008/Aurora-AI",
@@ -212,7 +208,6 @@ export const projects: Project[] = [
     summary: "Shows how BFS, DFS and A* explore the same maze, side by side.",
     category: "Software",
     tags: ["python", "pygame", "pathfinding"],
-    featured: true,
     thumbnail: "/images/projects/pathfinding-comparison-demo.gif",
     thumbnailAlt: "Side-by-side pathfinding algorithm comparison",
     problem:
@@ -227,13 +222,14 @@ export const projects: Project[] = [
   },
   {
     id: "competition-robotics",
+    featured: true,
     sources: [
       { label: "Maze code", url: "https://github.com/AniketT0008/maze-solving-robot" },
       { label: "Sumo code", url: "https://github.com/AniketT0008/sumo-robot" },
     ],
     cover: "/images/projects/competition-robotics.svg",
     title: "Maze & Sumo Robots",
-    summary: "My Arduino robots placed first in maze solving and second in sumo in 2024.",
+    summary: "I built and programmed two Arduino robots for school. They placed first in maze solving and second in sumo in 2024.",
     category: "Robotics",
     tags: ["arduino", "cpp", "robotics"],
     thumbnail: "/images/projects/maze-robot-1st.png",
@@ -255,30 +251,30 @@ export const projects: Project[] = [
     thumbnail: "/images/projects/pid-self-balancing-robot.svg",
     thumbnailAlt: "Balancing robot against a damped oscillation curve",
     title: "PID Self-Balancing Robot",
-    summary: "Bench tests revealed how gearbox play and mismatched motors affect balance.",
+    summary: "I assembled and wired a two-wheel robot and traced uneven wheel response to mechanical play and differences between the motors.",
     category: "Robotics",
     tags: ["esp32", "cpp", "pid-control", "robotics"],
     problem:
       "Estimate pitch and tune a two-wheel balancing controller before evaluating it with matched motors.",
     approach:
-      "Implemented a complementary-filter estimate and serial controls for live PID tuning on the ESP32.",
+      "The AI-generated firmware combines MPU-6050 accelerometer and gyroscope readings in a complementary filter. The ESP32 compares estimated pitch with a setpoint and sends a signed motor command to the L298N driver.",
     learned:
-      "The robot still struggles to balance. Gearbox backlash and mismatched motors are likely contributors. I plan to retest with matched motors.",
+      "The robot still struggles to balance. Gearbox backlash and mismatched motors are likely contributors. A matched-motor test would help separate mechanical effects from controller tuning.",
     githubUrl: "https://github.com/AniketT0008/pid-self-balancing-robot",
     year: "2026",
   },
   {
     id: "stm32-firmware",
-    privateSource: true,
     featured: true,
+    privateSource: true,
     cover: "/images/projects/stm32-firmware.svg",
     title: "STM32 Custom Firmware",
-    summary: "I built an interrupt-driven UART interface in C and wrote a Python test suite that checked 10,000 replies on an STM32F446RE.",
+    summary: "I wrote register-level C firmware for an STM32F446RE and stress-tested the UART queues with a multithreaded Python client.",
     category: "Embedded systems",
     tags: ["embedded-c", "uart", "stm32", "python"],
     problem: "A missing PONG didn’t tell me whether the board had lost a byte or my test script had read a heartbeat instead.",
     approach: "I configured USART2 at 115,200 baud using the STM32 registers. Interrupt handlers move bytes through circular buffers, while the main loop parses commands. I added separate counters for hardware overruns, dropped bytes and rejected messages.",
-    learned: "On my Windows setup, a PING reached the board during an automatic XOFF pause. I moved flow control into the Python receiver thread. In a controlled retest, the board received zero bytes during the pause and PONG arrived after 4.453 seconds.",
+    learned: "The failed repeat showed why I needed separate counters. The UART reported no overrun, but the software receive queue dropped bytes. I still need to establish repeatable delivery under sustained load.",
     year: "2026",
   },
 ];
