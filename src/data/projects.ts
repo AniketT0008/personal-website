@@ -85,6 +85,8 @@ export type Project = {
   approach: string;
   learned: string;
   githubUrl?: string;
+  sources?: { label: string; url: string }[];
+  privateSource?: boolean;
   demoUrl?: string;
   year: string;
 };
@@ -134,7 +136,7 @@ export const projects: Project[] = [
     approach:
       "Replaced raw-image features with MediaPipe hand landmarks and a compact MLP, then connected predictions to Wi-Fi motor commands.",
     learned:
-      "Fixed left/right misclassification and reduced model training time to under one second.",
+      "Using hand landmarks resolved the left/right confusion in my tests. Training took under a second on my setup. That measures training time, not the robot’s response time.",
     githubUrl: "https://github.com/AniketT0008/gesture-controlled-robot",
     year: "2026",
   },
@@ -197,7 +199,6 @@ export const projects: Project[] = [
     learned:
       "Structured outputs make it easier to review how a prototype reached its recommendation; this remains a decision-support experiment.",
     githubUrl: "https://github.com/AniketT0008/Aurora-AI",
-    demoUrl: "https://aurora-ai-o2f6.onrender.com/",
     year: "2026",
   },
   {
@@ -222,9 +223,13 @@ export const projects: Project[] = [
   },
   {
     id: "competition-robotics",
+    sources: [
+      { label: "Maze code", url: "https://github.com/AniketT0008/maze-solving-robot" },
+      { label: "Sumo code", url: "https://github.com/AniketT0008/sumo-robot" },
+    ],
     cover: "/images/projects/competition-robotics.svg",
     title: "Maze & Sumo Robots",
-    summary: "Two Arduino robots took first in maze solving and second in sumo at FEP.",
+    summary: "My Arduino robots placed first in maze solving and second in sumo in 2024.",
     category: "Robotics",
     tags: ["arduino", "cpp", "robotics"],
     thumbnail: "/images/projects/maze-robot-1st.png",
@@ -235,9 +240,9 @@ export const projects: Project[] = [
     problem:
       "Build autonomous robots that can navigate a maze and respond to an opponent in a timed arena.",
     approach:
-      "Tuned navigation, drive response, and recovery behavior for the two competition formats.",
+      "The maze robot uses ultrasonic wall readings to follow the left wall. The sumo robot searches for an opponent, charges, then backs away when it detects the black boundary tape.",
     learned:
-      "Small changes to robot behavior and mechanical fit can decide whether a strategy works in a real arena.",
+      "The two robots needed different priorities. The maze robot follows a wall, while the sumo robot has to interrupt a charge as soon as it reaches the edge.",
     year: "2024",
   },
   {
@@ -254,25 +259,26 @@ export const projects: Project[] = [
     approach:
       "Implemented a complementary-filter estimate and serial controls for live PID tuning on the ESP32.",
     learned:
-      "Bench tests isolated residual instability to gearbox backlash and motor mismatch; a matched-motor retest is next.",
+      "The robot still struggles to balance. Gearbox backlash and mismatched motors are likely contributors. I plan to retest with matched motors.",
     githubUrl: "https://github.com/AniketT0008/pid-self-balancing-robot",
     year: "2026",
   },
   {
     id: "bare-metal-avr",
+    privateSource: true,
     cover: "/images/projects/bare-metal-avr.svg",
     thumbnail: "/images/projects/bare-metal-avr.svg",
     thumbnailAlt: "Microcontroller board with a square wave",
     title: "Bare-Metal AVR Firmware",
-    summary: "Controls a microcontroller pin directly from C, from register setup to flashing the board.",
+    summary: "Register-level C on the ATmega328P for LED output, button input and timer polling.",
     category: "Robotics",
     tags: ["cpp", "embedded-c"],
     problem:
       "Understand the path from a register-level change to firmware running on a microcontroller.",
     approach:
-      "Configured an output, built ELF and Intel HEX images, and programmed the board through its serial bootloader.",
+      "I configured GPIO registers for an LED and a button, then used Timer1 polling to control timing. I built the firmware as an ELF file and flashed the Intel HEX image through the bootloader.",
     learned:
-      "A small firmware change still depends on the complete build and flashing path.",
+      "With a delay loop, the CPU waits for the next blink. Polling a timer flag lets the main loop check other inputs between ticks.",
     year: "2026",
   },
 ];

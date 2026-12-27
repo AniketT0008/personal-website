@@ -16,8 +16,8 @@ export const about = {
   ],
 
   funFacts: [
-    "Gesture robot: fixed left/right misclassification and reduced training to under one second with hand landmarks and a compact MLP",
-    "Competition robotics: 1st place in Maze and 2nd place in Sumo at FEP",
+    "Gesture robot: distinguished left from right using hand landmarks and a compact MLP",
+    "Competition robotics: first in maze solving and second in sumo in 2024",
     "ProjectForge AI is live and generates career-ready material from project artifacts",
   ],
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Mail, ScanLine, RadioTower, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
@@ -8,7 +8,7 @@ import { ProjectModal } from "@/components/ProjectModal";
 import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
 import { skillCategories, skillsByCategory } from "@/data/skills";
-import { projects, getTagById } from "@/data/projects";
+import { projects, getTagById, getProjectById } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
@@ -29,13 +29,20 @@ function ProjectCard({
 }) {
   return (
     <article className="simple-card">
-      <button type="button" className="project-open" onClick={() => onOpen(project)}
+      <a className="project-open" href={`/projects/${project.id}`}
+        onClick={event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+          event.preventDefault();
+          event.currentTarget.focus({ preventScroll: true });
+          window.history.pushState({ portfolioProject: project.id }, "", event.currentTarget.href);
+          onOpen(project);
+        }}
         aria-label={`Open ${project.title} details`}>
         <span className="simple-card-media">
           <Image src={project.cover} alt="" fill unoptimized />
         </span>
         <span className="project-title">{project.title}<ArrowUpRight size={20} aria-hidden /></span>
-      </button>
+      </a>
       <p>{project.summary}</p>
       <div className="simple-card-meta">
         <span>{project.tags.slice(0, 2).map(id => getTagById(id)?.label).filter(Boolean).join(" · ")}</span>
@@ -48,6 +55,15 @@ function ProjectCard({
 export default function HomePage() {
   const [expanded, setExpanded] = useState(false);
   const [activeProject, setActiveProject] = useState<Project | null>(null);
+
+  useEffect(() => {
+    function restoreProject() {
+      const id = window.location.pathname.match(/^\/projects\/([^/]+)$/)?.[1];
+      setActiveProject(id ? getProjectById(id) ?? null : null);
+    }
+    window.addEventListener("popstate", restoreProject);
+    return () => window.removeEventListener("popstate", restoreProject);
+  }, []);
 
   return (
     <div className="simple-home" id="top">
@@ -145,7 +161,7 @@ export default function HomePage() {
         <span>© 2026 Aniket Thakur</span>
         <Link href="#top">Back to top ↑</Link>
       </footer>
-      <ProjectModal project={activeProject} onClose={() => setActiveProject(null)} />
+      <ProjectModal project={activeProject} onClose={() => window.history.back()} />
     </div>
   );
 }

@@ -49,11 +49,11 @@ body { font-family:var(--font-display),Arial,sans-serif; }
 .simple-text-link { width:fit-content; color:var(--signal); margin-top:1rem; }
 .simple-contact p { max-width:56ch; margin-top:.8rem; }
 .simple-footer { border-top:1px solid var(--border); padding:1.5rem 0; }
-[role=dialog].bg-bg-elevated { background:var(--panel); }
-[role=dialog] span.rounded-full,.skill-route-card .home-project-tags span { color:#233caa; background:#edf1ff; border-color:transparent; }
-[role=dialog] .border-b { border-color:var(--border); }
-[role=dialog] .bg-bg-muted img { object-fit:contain; }
-[role=dialog] .bg-bg-muted { background:#eef1f7; }
+:is(.project-dialog,.project-page).bg-bg-elevated { background:var(--panel); }
+:is(.project-dialog,.project-page) span.rounded-full,.skill-route-card .home-project-tags span { color:#233caa; background:#edf1ff; border-color:transparent; }
+:is(.project-dialog,.project-page) .border-b { border-color:var(--border); }
+:is(.project-dialog,.project-page) .bg-bg-muted img { object-fit:contain; }
+:is(.project-dialog,.project-page) .bg-bg-muted { background:#eef1f7; }
 @media (prefers-reduced-motion:no-preference) {
   .simple-card-media img { transition:transform .3s; }
   .project-open:hover img { transform:scale(1.045); }
@@ -113,8 +113,8 @@ html.dark {
 .dark .simple-card-meta span+span:before { color:#868686; }
 .dark ::selection { color:#eee; background:#40506c; }
 .dark .to-dark,.light .to-light { display:none; }
-.dark [role=dialog] .bg-bg-muted { background:#000000; }
-.dark [role=dialog] span.rounded-full,.dark .skill-route-card .home-project-tags span { background:var(--signal-dim); color:#c6d7ff; }
+.dark :is(.project-dialog,.project-page) .bg-bg-muted { background:#000000; }
+.dark :is(.project-dialog,.project-page) span.rounded-full,.dark .skill-route-card .home-project-tags span { background:var(--signal-dim); color:#c6d7ff; }
 .skills-section { display:grid; grid-template-columns:1fr 2.5fr; gap:2rem; }
 .skills-section dl>div { display:grid; grid-template-columns:11rem 1fr; gap:1rem; padding:1.2rem 0; }
 .skills-section dl>div+div { border-top:1px solid var(--border); }
@@ -238,3 +238,13 @@ html.dark {
   .simple-contact .simple-actions { display: grid; grid-template-columns: 1fr 1fr; }
   .simple-contact .simple-button-primary { grid-column: 1/-1; }
 }
+
+.project-open { display:block; }
+.project-dialog {
+  margin:auto; padding:0; border:0; border-radius:1rem;
+  width:min(42rem,94vw); max-height:92dvh;
+  background:var(--panel); color:var(--fg); overflow:hidden;
+}
+.project-dialog::backdrop { background:rgb(0 0 0 / .7); backdrop-filter:blur(4px); }
+.project-dialog :focus-visible { outline:2px solid var(--signal); outline-offset:2px; }
+@media(max-width:580px) { .project-open { display:grid; } }
