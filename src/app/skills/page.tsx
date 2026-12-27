@@ -1,4 +1,9 @@
+import { pageMetadata } from "@/lib/metadata";
 import { skillsByCategory, skillCategories } from "@/data/skills";
+
+export const metadata = pageMetadata("/skills", "Skills",
+  "Explore the languages, computer vision tools, hardware platforms and design software Aniket Thakur uses in engineering projects."
+);
 
 export default function SkillsPage() {
   const grouped = skillsByCategory();

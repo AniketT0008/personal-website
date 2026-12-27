@@ -1,5 +1,10 @@
+import { pageMetadata } from "@/lib/metadata";
 import { about } from "@/data/about";
 import { siteConfig } from "@/data/site";
+
+export const metadata = pageMetadata("/about", "About",
+  "Meet Aniket Thakur, a McMaster Engineering student working on robotics, computer vision and embedded software."
+);
 
 export default function AboutPage() {
   return (

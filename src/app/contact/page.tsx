@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/data/site";
 
 const links = [
@@ -20,6 +21,10 @@ const links = [
     value: "@AniketT0008",
   },
 ] as const;
+
+export const metadata = pageMetadata("/contact", "Contact",
+  "Get in touch with Aniket Thakur about engineering co-ops, design teams and robotics collaborations."
+);
 
 export default function ContactPage() {
   return (

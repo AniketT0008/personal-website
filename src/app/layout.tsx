@@ -11,6 +11,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 export const metadata: Metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
+  alternates: { canonical: "/" },
   metadataBase: new URL(siteConfig.url),
   openGraph: {
     title: siteConfig.title,

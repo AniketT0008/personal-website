@@ -1,4 +1,9 @@
+import { pageMetadata } from "@/lib/metadata";
 import { work } from "@/data/work";
+
+export const metadata = pageMetadata("/experience", "Experience",
+  "Explore Aniket Thakur’s McMaster engineering education and his roles with MAC RoboMaster and AIAA McMaster FIRESAT."
+);
 
 export default function ExperiencePage() {
   return (
