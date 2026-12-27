@@ -181,3 +181,60 @@ html.dark {
   .simple-card>p { margin:.7rem 0 .45rem; font-size:.91rem; }
   .simple-card+.simple-card { padding-top:1.4rem; border-top:1px solid var(--border); }
 }
+
+/* Balanced typography and responsive spacing */
+:root {
+  --portfolio-body: 1.0625rem;
+  --portfolio-label: .9375rem;
+}
+.simple-home :is(.team-feature p, .skill-line dd, .simple-card > p, .simple-contact p) {
+  font-size: var(--portfolio-body);
+  line-height: 1.6;
+}
+.simple-home :is(.simple-card-meta, .simple-eyebrow, .simple-footer) { font-size: .84rem; }
+.simple-home .team-feature .team-role { font-size: var(--portfolio-label); font-weight: 500; }
+.skill-line dt { font-size: 1.16rem; letter-spacing: -.02em; }
+.skill-line svg { width: 21px; height: 21px; }
+.simple-home .skill-line dd { display: flex; flex-wrap: wrap; column-gap: 1rem; padding-left: 1.9rem; line-height: 1.7; }
+.skill-line dd span { white-space: nowrap; }
+.team-feature h3 { font-size: 1.42rem; }
+.team-feature p { max-width: 54ch; }
+.simple-home :is(.simple-text-link, .simple-button, .project-switch) { font-size: 1rem; }
+.simple-contact { padding: clamp(1.6rem, 3vw, 3rem); gap: 2rem; }
+.simple-contact .simple-actions { flex-shrink: 0; }
+.simple-contact p { max-width: 50ch; }
+.simple-nav-links { font-size: 1rem; }
+.simple-lede { font-size: clamp(1.1rem, 1.55vw, 1.25rem); }
+.project-title { font-size: 1.36rem; }
+.profile-grid { gap: 5%; }
+.skill-line + .skill-line { margin-top: 1.25rem; }
+@media (max-width: 970px) {
+  .profile-grid { gap: 2.8rem; }
+  .simple-contact .simple-actions { flex-shrink: 1; }
+}
+@media (max-width: 740px) {
+  .simple-nav { flex-wrap: wrap; padding: .7rem 0; gap: .6rem; }
+  .simple-brand { font-size: 1rem; gap: .5rem; }
+  .simple-nav-links { width: 100%; font-size: .93rem; justify-content: space-between; gap: .35rem; }
+  .theme-toggle { position: absolute; top: 10px; right: 5%; }
+  .simple-home [id], #top { scroll-margin-top: 106px; }
+  .simple-home .simple-eyebrow { font-size: .73rem; }
+  .project-heading h2 { font-size: 1.4rem; }
+  .project-title { font-size: 1.1rem; }
+  .simple-home .project-switch { font-size: .9rem; }
+  .simple-contact .simple-actions { width: 100%; }
+  .simple-contact .simple-button { font-size: .94rem; padding: .6rem .7rem; }
+  .simple-contact .simple-button-primary { width: 100%; justify-content: center; }
+  .simple-contact .simple-button:not(.simple-button-primary) { flex: 1; justify-content: center; }
+  .simple-home .simple-footer { font-size: .75rem; }
+  .team-feature { gap: .75rem; }
+  .team-feature h3 { font-size: 1.22rem; }
+  .simple-home .skill-line dd { padding-left: 0; }
+}
+@media (max-width: 370px) {
+  .simple-nav-links { font-size: .86rem; }
+}
+@media (max-width: 360px) {
+  .simple-contact .simple-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .simple-contact .simple-button-primary { grid-column: 1/-1; }
+}

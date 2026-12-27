@@ -111,7 +111,11 @@ export default function HomePage() {
               return (
                 <div key={category} className="skill-line">
                   <dt><Icon size={18} aria-hidden />{category}</dt>
-                  <dd>{skills[category].map(skill => skill.label).join(" · ")}</dd>
+                  <dd>
+                    {skills[category].map(skill => (
+                      <span key={skill.id}>{skill.label}</span>
+                    ))}
+                  </dd>
                 </div>
               );
             })}
