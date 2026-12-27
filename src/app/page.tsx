@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, Layers, Aperture, ChevronDown } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
-import { siteConfig } from "@/data/site";
 import { work } from "@/data/work";
 import { skillCategories, skillsByCategory } from "@/data/skills";
 import { projects, getTagById, getProjectById } from "@/data/projects";
@@ -77,7 +76,7 @@ export default function HomePage() {
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>
-            <Link className="simple-button" href="#contact"><Mail size={16} aria-hidden /> Get in touch</Link>
+            <Link className="simple-button" href="/contact"><Mail size={16} aria-hidden /> Get in touch</Link>
           </div>
         </div>
         <Image className="assembly" src="/images/assembly.svg" width={600} height={360} priority unoptimized alt="" />
@@ -88,7 +87,7 @@ export default function HomePage() {
           <h2>{expanded ? "All projects" : "Selected projects"}</h2>
           <button className="project-switch" aria-expanded={expanded} aria-controls="project-list"
             onClick={() => setExpanded(value => !value)}>
-            {expanded ? "Show highlights" : `View all ${projects.length}`} <ChevronDown size={17} aria-hidden />
+            {expanded ? "Show highlights" : "View all"} <ChevronDown size={17} aria-hidden />
           </button>
         </header>
         <div className="simple-card-grid" id="project-list">
@@ -96,6 +95,13 @@ export default function HomePage() {
             <ProjectCard key={project.id} project={project} onOpen={setActiveProject} />
           ))}
         </div>
+        {expanded && (
+          <div className="mt-10 flex justify-center">
+            <Link className="simple-button" href="/contact" aria-label="View more — contact Aniket">
+              View more <ArrowUpRight size={16} aria-hidden />
+            </Link>
+          </div>
+        )}
       </section>
 
       <div className="profile-grid">
@@ -131,24 +137,6 @@ export default function HomePage() {
           </dl>
         </section>
       </div>
-
-      <section className="simple-contact" id="contact">
-        <div>
-          <h2>Get in touch</h2>
-          <p>I’m looking for co-op opportunities and collaborators in robotics, embedded systems and computer vision.</p>
-        </div>
-        <div className="simple-actions">
-          <a className="simple-button simple-button-primary" href={"mailto:" + siteConfig.email}>
-            <Mail size={15} aria-hidden /> Email me
-          </a>
-          <a className="simple-button" href={siteConfig.social.github} target="_blank" rel="noopener noreferrer">
-              GitHub <ArrowUpRight size={16} aria-hidden />
-            </a>
-          <a className="simple-button" href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer">
-            LinkedIn <ArrowUpRight size={14} aria-hidden />
-          </a>
-        </div>
-      </section>
 
       <footer className="simple-footer">
         <span>© 2026 Aniket Thakur</span>

@@ -8,7 +8,7 @@ const links = [
   { href: "/#projects", label: "Projects" },
   { href: "/#teams", label: "IEEE" },
   { href: "/#skills", label: "Skills" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 function toggleTheme() {
