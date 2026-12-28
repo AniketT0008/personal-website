@@ -1,4 +1,4 @@
-export const skillCategories = ["Programming", "Embedded systems", "Robotics & control", "Vision & ML", "CAD & electronics", "Software development"] as const;
+export const skillCategories = ["Core skills", "Hardware", "Working knowledge", "Currently learning"] as const;
 export type SkillCategory = typeof skillCategories[number];
 
 export type Skill = {
@@ -12,47 +12,10 @@ export const skillCategoryColors = Object.fromEntries(
 ) as Record<SkillCategory, { text: string; bg: string }>;
 
 const byArea: Record<SkillCategory, string[]> = {
-  "Programming": [
-    "C",
-    "C++",
-    "Python",
-    "Java",
-    "TypeScript",
-    "JavaScript"
-  ],
-  "Embedded systems": [
-    "STM32",
-    "ESP32",
-    "Arduino",
-    "Embedded C",
-    "UART",
-    "I²C"
-  ],
-  "Robotics & control": [
-    "Motor control",
-    "Sensor integration",
-    "PID fundamentals"
-  ],
-  "Vision & ML": [
-    "OpenCV",
-    "MediaPipe",
-    "scikit-learn",
-    "NumPy",
-    "TensorFlow",
-    "PyTorch"
-  ],
-  "CAD & electronics": [
-    "Autodesk Inventor",
-    "Fusion 360",
-    "Altium Designer (learning)"
-  ],
-  "Software development": [
-    "Next.js",
-    "FastAPI",
-    "Supabase",
-    "Git",
-    "Vercel"
-  ]
+  "Core skills": ["Embedded C", "Python", "UART", "Hardware debugging"],
+  "Hardware": ["STM32", "ESP32", "Arduino", "Motor drivers", "Sensors"],
+  "Working knowledge": ["C++", "Git", "I²C", "Autodesk Inventor"],
+  "Currently learning": ["PCB design in Altium Designer", "PID tuning"]
 };
 
 export const skills: Skill[] = skillCategories.flatMap(category =>

@@ -1,5 +1,6 @@
 "use client";
 
+import { SystemDiagram } from "./SystemDiagram";
 import { useEffect, useRef } from "react";
 import { GestureStudy } from "./GestureStudy";
 import Image from "next/image";
@@ -87,6 +88,11 @@ export function ProjectDetails({ project }: { project: Project }) {
             <summary>What happened on the first repeat?</summary>
             <p>The first 5,966 replies passed. Reply 5,967 had all nine lines, but reported 70 receive drops. The later ERRORS query showed 290 drops, zero UART overruns and zero rejected messages. Both successful runs finished with all three error counters at zero.</p>
           </details>
+          <details>
+            <summary>How I’d investigate the drops</summary>
+            <p>Each STATUS command generates nine lines of output. My hypothesis is that bytes already in flight after XOFF can fill the remaining receive space. I’d log peak queue depth and bytes arriving after XOFF, then repeat the same bursts with an earlier pause threshold.</p>
+            <p>I’d compare three 10,000-command runs per setting for elapsed time, complete replies and zero error counts. Sequence numbers would also expose duplicate or missing replies that identical STATUS requests can hide. This test is still pending.</p>
+          </details>
         </section>
       ) : project.videoUrl ? (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg bg-bg-muted">
@@ -131,8 +137,8 @@ export function ProjectDetails({ project }: { project: Project }) {
         })}
       </div>
 
-      {project.category === "Hackathons" && (
-        <Section title="Team hackathon">I worked on this prototype with a team. We used AI to generate the implementation.</Section>
+      {project.teamNote && (
+        <Section title="Team hackathon">{project.teamNote}</Section>
       )}
       {project.id === "pid-self-balancing-robot" && (
         <Section title="My contribution">I assembled the chassis, wired the IMU, ESP32 and motor driver, and troubleshot the hardware. AI generated the control firmware. The robot does not balance reliably.</Section>
@@ -154,6 +160,7 @@ export function ProjectDetails({ project }: { project: Project }) {
           </details>
         </section>
       )}
+      <SystemDiagram id={project.id} />
       <Section title="What I learned">{project.learned}</Section>
 
       {project.gallery && project.gallery.length > 0 && (
@@ -182,7 +189,6 @@ export function ProjectDetails({ project }: { project: Project }) {
       )}
 
       <div className="flex flex-wrap gap-3 pb-2">
-        {project.privateSource && <p className="text-sm text-fg-muted">Source code is private.</p>}
         {(project.sources ?? (project.githubUrl ? [{ label: "GitHub", url: project.githubUrl }] : [])).map(source => (
           <a
             key={source.url}

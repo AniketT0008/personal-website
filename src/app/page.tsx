@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, Layers, Aperture, ChevronDown, DraftingCompass, Cog } from "lucide-react";
+import { ArrowUpRight, Mail, CircuitBoard, Cpu, Code2, ChevronDown, DraftingCompass, Cog } from "lucide-react";
 import { ProjectModal } from "@/components/ProjectModal";
 import { work } from "@/data/work";
 import { skillCategories, skillsByCategory } from "@/data/skills";
@@ -11,7 +11,7 @@ import { projects, getTagById, getProjectById } from "@/data/projects";
 import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
-const icons = [Code2, Cpu, Cog, Aperture, DraftingCompass, Layers];
+const icons = [Code2, Cpu, Cog, DraftingCompass];
 const featured = ["stm32-firmware", "gesture-controlled-robot", "competition-robotics"];
 const ordered = [...projects].sort((a, b) =>
   (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
@@ -97,8 +97,8 @@ export default function HomePage() {
         </div>
         {expanded && (
           <div className="mt-10 flex justify-center">
-            <Link className="simple-button" href="/contact" aria-label="Get in touch about more projects">
-              Want to see more? Get in touch <ArrowUpRight size={16} aria-hidden />
+            <Link className="simple-button" href="/contact">
+              Get in touch <ArrowUpRight size={16} aria-hidden />
             </Link>
           </div>
         )}
@@ -116,7 +116,7 @@ export default function HomePage() {
               </div>
             </article>
           ))}
-          <Link className="simple-text-link" href="/experience">Education and experience <ArrowUpRight size={16} aria-hidden /></Link>
+          <Link className="simple-text-link" href="/about">About me <ArrowUpRight size={16} aria-hidden /></Link>
         </section>
         <section id="skills">
           <h2>Skills</h2>

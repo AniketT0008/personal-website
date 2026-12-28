@@ -12,7 +12,7 @@ Use Node 22. Run `npm ci`, then `npm run dev` and open http://localhost:3000. Th
 
 - Edit projects in `src/data/projects.ts` and featured order in `src/app/page.tsx`.
 - Store artwork and recordings under `public/images` and `public/videos`. Supply a 1200 × 630 PNG in `public/social` named after each project ID.
-- Project routes and the sitemap use the catalog. The STM32 case study shares bench results only. Firmware stays in a separate private repository.
+- Project routes and the sitemap use the catalog. The STM32 case study links to the [firmware, test client and bench report](https://github.com/AniketT0008/STM32-Custom-Firmware/tree/main/Firmware-Validation).
 
 ## Checks and release
 

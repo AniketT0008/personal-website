@@ -1,3 +1,4 @@
+import { SystemDiagram } from "./SystemDiagram";
 import { useState } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import "./gesture.css";
@@ -72,6 +73,7 @@ export function GestureStudy() {
 
       <section>
         <h3>From a gesture to motor movement</h3>
+        <SystemDiagram id="gesture-controlled-robot" />
         <ol className="gs-path">
           <li><b>Laptop · Python</b> A capture thread reads the webcam while the classifier predicts forward, backward, left, right or stop.</li>
           <li><b>Command filter</b> The controller discards predictions below 70% confidence. Three of the last five predictions must agree before it sends a command.</li>
