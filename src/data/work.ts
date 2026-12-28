@@ -39,10 +39,10 @@ export const work: WorkEntry[] = [
   {
     id: "ieee",
     company: "IEEE McMaster",
-    role: "Student involvement",
+    role: "Microprocessor Team",
     employmentType: "Student organization",
     dateRange: "Current",
     location: "Hamilton, ON",
-    description: "I’m involved with IEEE at McMaster. My interests include embedded systems, electronics and robotics.",
+    description: "I’m planning the power stage for a 3D printer controller. I’m comparing components for the 5 V and 3.3 V rails, input protection and heater switches.",
   },
 ];

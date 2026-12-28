@@ -6,8 +6,8 @@ export const siteConfig = {
   name: "Aniket Thakur",
   shortName: "ANIKET",
   lastName: "THAKUR",
-  tagline: "McMaster Engineering I · Robotics · Embedded Systems · Applied AI",
-  location: "Hamilton, ON",
+  tagline: "McMaster Engineering I · Embedded Systems · Firmware · Robotics",
+  location: "GTA & Hamilton, ON",
   email: "aniketthakur20008@gmail.com",
   availability: "Open to co-ops, design teams & collabs" as string | null,
 
@@ -17,9 +17,9 @@ export const siteConfig = {
     twitter: null as string | null,
   },
 
-  title: "Aniket Thakur — Robotics, Embedded Systems & Applied AI",
+  title: "Aniket Thakur — Embedded Systems, Firmware & Robotics",
   description:
-    "McMaster Engineering I student building robotics, embedded systems, computer vision, and applied AI projects.",
+    "McMaster Engineering co-op student building robots and testing STM32 firmware. Available May to August 2027 in the GTA and Hamilton.",
   url: "https://aniketthakur.vercel.app",
 } as const;
 

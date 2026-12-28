@@ -71,8 +71,8 @@ export default function HomePage() {
           <p className="simple-eyebrow">Engineering I &nbsp;/&nbsp; McMaster University</p>
           <h1>Aniket Thakur<span aria-hidden="true">.</span></h1>
           <p className="simple-lede">
-            I build robots and write the software that helps them see and move.
-            I’m a first-year engineering co-op student at McMaster University. My focus is embedded systems and computer vision.
+            I build robots and write embedded firmware.
+            I’m a first-year engineering co-op student at McMaster University. I’m looking for a May–August 2027 co-op in firmware, hardware testing or robotics in the GTA or Hamilton.
           </p>
           <div className="simple-actions">
             <Link className="simple-button simple-button-primary" href="#projects">View projects ↓</Link>

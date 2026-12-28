@@ -26,7 +26,7 @@ export default function AboutPage() {
         </div>
 
         <aside className="space-y-8 border-t border-[color:var(--border)] pt-6 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-          <ListBlock title="Education & involvement" items={["McMaster University · Engineering I Co-op", "Hamilton, ON · Expected graduation 2030", "IEEE McMaster · Student involvement"]} />
+          <ListBlock title="Education & involvement" items={["McMaster University · Engineering I Co-op", "Hamilton, ON · Expected graduation 2030", "IEEE McMaster · Microprocessor Team"]} />
           <ListBlock title="A few facts" items={[...about.funFacts]} />
           <ListBlock
             title="Currently learning"
