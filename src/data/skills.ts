@@ -14,8 +14,8 @@ export const skillCategoryColors = Object.fromEntries(
 const byArea: Record<SkillCategory, string[]> = {
   "Core skills": ["Embedded C", "Python", "UART", "Hardware debugging"],
   "Hardware": ["STM32", "ESP32", "Arduino", "Motor drivers", "Sensors"],
-  "Working knowledge": ["C++", "Git", "I²C", "Autodesk Inventor"],
-  "Currently learning": ["PCB design in Altium Designer", "PID tuning"]
+  "Working knowledge": ["C++", "Git", "I²C", "Altium Designer (2-layer)", "Autodesk Inventor"],
+  "Currently learning": ["4-layer PCB layout", "PID tuning"]
 };
 
 export const skills: Skill[] = skillCategories.flatMap(category =>

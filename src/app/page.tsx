@@ -13,9 +13,10 @@ import type { Project } from "@/data/projects";
 const skills = skillsByCategory();
 const icons = [Code2, Cpu, Cog, DraftingCompass];
 const featured = ["stm32-firmware", "gesture-controlled-robot", "competition-robotics"];
+const priority = [...featured, "pcb-design-portfolio"];
 const ordered = [...projects].sort((a, b) =>
-  (featured.includes(a.id) ? featured.indexOf(a.id) : featured.length) -
-  (featured.includes(b.id) ? featured.indexOf(b.id) : featured.length)
+  (priority.includes(a.id) ? priority.indexOf(a.id) : priority.length) -
+  (priority.includes(b.id) ? priority.indexOf(b.id) : priority.length)
 );
 const teamEntries = work.filter((entry) => entry.employmentType === "Student organization");
 

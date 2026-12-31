@@ -15,9 +15,10 @@ export const about = {
   funFacts: [
     "First in maze solving and second in sumo in 2024",
     "Two of three STM32 stress runs passed all 90,000 line checks",
+    "Five 2-layer digital PCB exercises completed in Altium Designer",
   ],
   currentlyLearning: [
-    "PCB design in Altium Designer",
+    "4-layer PCB design in Altium Designer (custom STM32 board next)",
     "How PID gains affect oscillation and settling time",
   ],
 } as const;

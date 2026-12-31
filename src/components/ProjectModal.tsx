@@ -94,6 +94,27 @@ export function ProjectDetails({ project }: { project: Project }) {
             <p>I’d compare three 10,000-command runs per setting for elapsed time, complete replies and zero error counts. Sequence numbers would also expose duplicate or missing replies that identical STATUS requests can hide. This test is still pending.</p>
           </details>
         </section>
+      ) : project.id === "pcb-design-portfolio" ? (
+        <section className="bench" aria-label="Digital PCB design log">
+          <h3>Altium Designer · Digital exercises (not fabricated)</h3>
+          <dl>
+            <div><dt>Boards complete</dt><dd>5</dd></div>
+            <div><dt>Layer count</dt><dd>2</dd></div>
+            <div><dt>Shorts / unrouted</dt><dd>0</dd></div>
+          </dl>
+          <p>Every board below was captured, routed and DRC-checked in Altium Designer. Physical fabrication and bench testing are planned for the later flagship STM32 board.</p>
+          <ul>
+            <li><span><b>01 · Green LED Indicator</b></span><b>Gerbers · Drill · BOM exported</b></li>
+            <li><span><b>02 · Three-LED Control (50 × 50 mm)</b></span><b>Custom symbols &amp; GND pour</b></li>
+            <li><span><b>03 · USB-C to 3.3 V Supply</b></span><b>USB4135 · ESDA7P60 · TLV75533P</b></li>
+            <li><span><b>04 · DC Motor Controller</b></span><b>AO3400A · B340AE-13 flyback</b></li>
+            <li><span><b>05 · BME280 I²C Sensor (20 × 15 mm)</b></span><b>Top +3.3 V / Bottom GND plane</b></li>
+          </ul>
+          <details>
+            <summary>What comes next</summary>
+            <p>Phase 3 starts with a custom STM32 development board, followed by a buck converter, ESP32 board, CAN interface and a 4-layer robotics controller targeted for manufacturing and physical bring-up.</p>
+          </details>
+        </section>
       ) : project.videoUrl ? (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg bg-bg-muted">
           <video className="h-full w-full object-contain" controls preload="none" playsInline poster={project.videoPoster}>
