@@ -85,14 +85,14 @@ export default function HomePage() {
 
       <section className="simple-section" id="projects">
         <header className="simple-section-heading project-heading">
-          <h2>{expanded ? "All projects" : "Selected projects"}</h2>
+          <h2>{expanded ? "All projects" : "Projects"}</h2>
           <button className="project-switch" aria-expanded={expanded} aria-controls="project-list"
             onClick={() => setExpanded(value => !value)}>
             {expanded ? "Show highlights" : "View all"} <ChevronDown size={17} aria-hidden />
           </button>
         </header>
-        <div className="simple-card-grid" id="project-list">
-          {(expanded ? ordered : ordered.slice(0, 3)).map((project) => (
+        <div className={expanded ? "simple-card-grid" : "simple-card-grid simple-card-grid-featured"} id="project-list">
+          {(expanded ? ordered : ordered.slice(0, 4)).map((project) => (
             <ProjectCard key={project.id} project={project} onOpen={setActiveProject} />
           ))}
         </div>

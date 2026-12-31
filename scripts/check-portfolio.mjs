@@ -28,6 +28,6 @@ for (const page of pages) {
 }
 for(const [,asset] of read("src/data/projects.ts").matchAll(/"(\/(?:images|videos)\/[^"]+)"/g))
   assert.ok(existsSync("public"+asset), asset);
-assert.equal([...home.matchAll(/class="project-open"/g)].length,3);
+assert.equal([...home.matchAll(/class="project-open"/g)].length,4);
 assert.ok(!existsSync("public/resume/Aniket_Thakur_Resume.pdf"));
 console.log("Verified", pages.length, "pages and", projects.length, "project cards");

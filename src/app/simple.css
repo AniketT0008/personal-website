@@ -34,6 +34,7 @@ body { font-family:var(--font-display),Arial,sans-serif; }
 .simple-home sup { top:-1.15em; letter-spacing:0; }
 .simple-section-heading { margin-bottom:1.85rem; }
 .simple-card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3.2rem 1.7rem; }
+.simple-card-grid-featured { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .simple-card { position:relative; display:flex; flex-direction:column; }
 .project-open { text-align:left; }
 .project-open:after { position:absolute; content:""; inset:0; z-index:1; }
