@@ -3,7 +3,8 @@ const flows: Record<string, [string, string[], string]> = {
   "gesture-controlled-robot": ["Gesture pipeline", ["Webcam", "21 landmarks", "Class vote", "ESP32"], "A TCP command reaches the ESP32 over Wi-Fi. The L298N drives the wheels."],
   "pid-self-balancing-robot": ["Pitch feedback loop", ["Pitch error", "PID", "Motors", "Body tilt"], "↺ The MPU-6050 measures motion. The filtered pitch feeds back into the next error calculation."],
   "competition-robotics": ["Maze robot · top view", ["↑ Front", "← Left", "Arduino", "Right →"], "Three HC-SR04 sensors face the walls. The robot follows the wall on its left."],
-  "pcb-design-portfolio": ["Altium progression", ["LED & 3-LED", "USB-C 3.3 V", "DC Motor PWM", "BME280 I²C"], "Five digital 2-layer boards complete. Custom STM32 dev board is next before the first fabricated build."]
+  "pcb-design-portfolio": ["Altium progression", ["LED & 3-LED", "USB-C 3.3 V", "DC Motor PWM", "BME280 I²C"], "Five foundational 2-layer digital boards leading up to the custom 4-layer STM32F446 dev board."],
+  "stm32-dev-board": ["4-layer stackup & power", ["USB-C + TVS", "TLV76733 LDO", "STM32F446RE", "SWD & 3×16 GPIO"], "Stackup: Top Signal · Inner 1 GND · Inner 2 +3.3 V · Bottom Signal (49 × 56 mm, 0.6/0.3 mm vias)."]
 };
 
 export function SystemDiagram({ id }: { id: string }) {

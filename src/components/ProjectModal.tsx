@@ -112,9 +112,59 @@ export function ProjectDetails({ project }: { project: Project }) {
           </ul>
           <details>
             <summary>What comes next</summary>
-            <p>Phase 3 starts with a custom STM32 development board, followed by a buck converter, ESP32 board, CAN interface and a 4-layer robotics controller targeted for manufacturing and physical bring-up.</p>
+            <p>Phase 3 continues with a buck converter, ESP32 board, CAN interface and a 4-layer robotics controller targeted for fabrication and physical bring-up.</p>
           </details>
         </section>
+      ) : project.id === "stm32-dev-board" ? (
+        <>
+          {project.thumbnail && (
+            <figure className="space-y-2">
+              <a
+                href={project.thumbnail}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative block aspect-[4/3] w-full overflow-hidden rounded-lg bg-bg-muted"
+                title="Open full-resolution render"
+              >
+                <Image
+                  src={project.thumbnail}
+                  alt={project.thumbnailAlt ?? ""}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 42rem"
+                  className="object-contain"
+                  priority
+                />
+              </a>
+              <figcaption className="font-mono text-[11px] text-fg-subtle">
+                Altium Designer 3D top view · Click any board image to open full size
+              </figcaption>
+            </figure>
+          )}
+          <section className="bench" aria-label="STM32F446 4-layer PCB summary">
+          <h3>Altium Designer · 4-layer STM32F446RET6 board (not fabricated)</h3>
+          <dl>
+            <div><dt>Board size</dt><dd>49×56 mm</dd></div>
+            <div><dt>Layers</dt><dd>4</dd></div>
+            <div><dt>Components</dt><dd>29</dd></div>
+          </dl>
+          <p>Digital design complete with <strong>0</strong> clearance (0.15 mm), short-circuit, unrouted-net, width, hole and net-antennae violations in Altium DRC. Physical fabrication and bring-up are planned for the later flagship controller.</p>
+          <ul>
+            <li><span><b>MCU &amp; Clock</b></span><b>STM32F446RET6 (LQFP-64) · 8 MHz HSE + 27 pF</b></li>
+            <li><span><b>Power &amp; ESD</b></span><b>USB4135 USB-C · ESDA7P60 TVS · TLV76733DRVR</b></li>
+            <li><span><b>Stackup</b></span><b>Top / GND plane / +3.3 V plane / Bottom</b></li>
+            <li><span><b>Debug &amp; Control</b></span><b>1×5 SWD · B3F-1000 NRST · BOOT0 · 2× LED</b></li>
+            <li><span><b>Expansion</b></span><b>3× 1×16 GPIO headers (Port A, B, C + PD2)</b></li>
+          </ul>
+          <details>
+            <summary>Layout catch fixed during ECO</summary>
+            <p>During layout verification I caught C12 (8 MHz crystal load capacitor) connected to GND instead of NetC12_2 (U2-5 / Y1-1), corrected it via ECO, added a top bridge for Y1 and routed inner side buses cleanly with overpass bridges.</p>
+          </details>
+          <details>
+            <summary>Before manufacturing</summary>
+            <p>Before submitting Gerbers, I’d verify the J1 USB-C edge overhang in 3D view, run a final silkscreen and fab-house clearance review (default Altium rules flag fine-pitch pad slivers and silk edges), and export the full schematic PDF and manufacturing outputs.</p>
+          </details>
+          </section>
+        </>
       ) : project.videoUrl ? (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg bg-bg-muted">
           <video className="h-full w-full object-contain" controls preload="none" playsInline poster={project.videoPoster}>
@@ -189,21 +239,29 @@ export function ProjectDetails({ project }: { project: Project }) {
           <h3 className="font-mono text-[11px] uppercase tracking-wider text-fg-subtle">
             Gallery
           </h3>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className={project.gallery.length === 3 ? "grid gap-3 sm:grid-cols-3" : "grid gap-3 sm:grid-cols-2"}>
             {project.gallery.map((img) => (
-              <div
-                key={img.src}
-                className="relative aspect-[4/3] overflow-hidden rounded-lg bg-bg-muted"
-              >
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  sizes="(max-width: 640px) 100vw, 20rem"
-                  unoptimized={img.src.endsWith(".gif")}
-                  className="object-cover"
-                />
-              </div>
+              <figure key={img.src} className="space-y-1.5">
+                <a
+                  href={img.src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="relative block aspect-[4/3] overflow-hidden rounded-lg bg-bg-muted"
+                >
+                  <Image
+                    src={img.src}
+                    alt={img.alt}
+                    fill
+                    sizes={project.gallery && project.gallery.length === 3 ? "(max-width: 640px) 100vw, 14rem" : "(max-width: 640px) 100vw, 20rem"}
+                    unoptimized={img.src.endsWith(".gif")}
+                    className="object-contain"
+                    priority={project.id === "stm32-dev-board"}
+                  />
+                </a>
+                {project.id === "stm32-dev-board" && (
+                  <figcaption className="font-mono text-[11px] leading-snug text-fg-subtle">{img.alt}</figcaption>
+                )}
+              </figure>
             ))}
           </div>
         </div>

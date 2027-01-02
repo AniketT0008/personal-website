@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" stroke-linecap="round" stroke-linejoin="round">
+<style>:root{--bg:#e6edff;--ink:#182753;--paper:#fffdf8;--shade:#a9bee8;--blue:#315be5;--soft:#cadaff;--hot:#ff7a42;--rule:#91a3c6;--none:none}@media(prefers-color-scheme:dark){:root{--bg:#37435c;--ink:#131b30;--paper:#e0e6f4;--shade:#8598c3;--blue:#557fe0;--soft:#91b4ff;--hot:#ffa474;--rule:#8994ac;--none:none}}</style>
+<rect x="0" y="0" width="600" height="360" fill="var(--bg)"/>
+<defs>
+<pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+<circle cx="10" cy="10" r="1.05" fill="var(--rule)"/>
+</pattern>
+</defs>
+<rect width="600" height="360" fill="url(#p)" opacity=".32"/>
+<g transform="translate(300 182) rotate(-8)" stroke="var(--ink)" stroke-width="2.4">
+<!-- 4-layer stacked board edge shadow -->
+<rect x="-152" y="-110" width="304" height="236" rx="14" fill="var(--ink)"/>
+<rect x="-152" y="-115" width="304" height="236" rx="14" fill="var(--blue)"/>
+<rect x="-152" y="-120" width="304" height="236" rx="14" fill="var(--shade)"/>
+<rect x="-152" y="-125" width="304" height="236" rx="14" fill="var(--paper)"/>
+
+<!-- Top 1x16 GPIO header (J2) -->
+<rect x="-126" y="-112" width="252" height="16" rx="3" fill="var(--ink)"/>
+<g fill="var(--hot)" stroke-width="1.2">
+<rect x="-120" y="-108" width="8" height="8" rx="1"/>
+<rect x="-105" y="-108" width="8" height="8" rx="1"/>
+<rect x="-90" y="-108" width="8" height="8" rx="1"/>
+<rect x="-75" y="-108" width="8" height="8" rx="1"/>
+<rect x="-60" y="-108" width="8" height="8" rx="1"/>
+<rect x="-45" y="-108" width="8" height="8" rx="1"/>
+<rect x="-30" y="-108" width="8" height="8" rx="1"/>
+<rect x="-15" y="-108" width="8" height="8" rx="1"/>
+<rect x="0" y="-108" width="8" height="8" rx="1"/>
+<rect x="15" y="-108" width="8" height="8" rx="1"/>
+<rect x="30" y="-108" width="8" height="8" rx="1"/>
+<rect x="45" y="-108" width="8" height="8" rx="1"/>
+<rect x="60" y="-108" width="8" height="8" rx="1"/>
+<rect x="75" y="-108" width="8" height="8" rx="1"/>
+<rect x="90" y="-108" width="8" height="8" rx="1"/>
+<rect x="105" y="-108" width="8" height="8" rx="1"/>
+</g>
+
+<!-- Bottom 1x16 GPIO header (J4) -->
+<rect x="-126" y="82" width="252" height="16" rx="3" fill="var(--ink)"/>
+<g fill="var(--hot)" stroke-width="1.2">
+<rect x="-120" y="86" width="8" height="8" rx="1"/>
+<rect x="-105" y="86" width="8" height="8" rx="1"/>
+<rect x="-90" y="86" width="8" height="8" rx="1"/>
+<rect x="-75" y="86" width="8" height="8" rx="1"/>
+<rect x="-60" y="86" width="8" height="8" rx="1"/>
+<rect x="-45" y="86" width="8" height="8" rx="1"/>
+<rect x="-30" y="86" width="8" height="8" rx="1"/>
+<rect x="-15" y="86" width="8" height="8" rx="1"/>
+<rect x="0" y="86" width="8" height="8" rx="1"/>
+<rect x="15" y="86" width="8" height="8" rx="1"/>
+<rect x="30" y="86" width="8" height="8" rx="1"/>
+<rect x="45" y="86" width="8" height="8" rx="1"/>
+<rect x="60" y="86" width="8" height="8" rx="1"/>
+<rect x="75" y="86" width="8" height="8" rx="1"/>
+<rect x="90" y="86" width="8" height="8" rx="1"/>
+<rect x="105" y="86" width="8" height="8" rx="1"/>
+</g>
+
+<!-- Right 1x16 / SWD vertical header hints -->
+<rect x="128" y="-82" width="16" height="148" rx="3" fill="var(--ink)"/>
+<g fill="var(--hot)" stroke-width="1.2">
+<rect x="132" y="-76" width="8" height="8" rx="1"/>
+<rect x="132" y="-61" width="8" height="8" rx="1"/>
+<rect x="132" y="-46" width="8" height="8" rx="1"/>
+<rect x="132" y="-31" width="8" height="8" rx="1"/>
+<rect x="132" y="-16" width="8" height="8" rx="1"/>
+<rect x="132" y="-1" width="8" height="8" rx="1"/>
+<rect x="132" y="14" width="8" height="8" rx="1"/>
+<rect x="132" y="29" width="8" height="8" rx="1"/>
+<rect x="132" y="44" width="8" height="8" rx="1"/>
+</g>
+
+<!-- Copper fanout traces -->
+<g fill="none" stroke="var(--blue)" stroke-width="2.4">
+<path d="M-24 -52 V-78 L-34 -96"/>
+<path d="M-8 -52 V-82 L-10 -96"/>
+<path d="M8 -52 V-76 L18 -96"/>
+<path d="M24 -52 V-82 L34 -96"/>
+<path d="M-24 38 V64 L-34 82"/>
+<path d="M-8 38 V68 L-10 82"/>
+<path d="M8 38 V62 L18 82"/>
+<path d="M24 38 V68 L34 82"/>
+<path d="M52 -24 H84 L104 -44 H128"/>
+<path d="M52 -8 H96 L108 -14 H128"/>
+<path d="M52 8 H96 L108 16 H128"/>
+<path d="M52 24 H84 L104 42 H128"/>
+</g>
+<g fill="none" stroke="var(--hot)" stroke-width="3">
+<path d="M-112 -20 H-84 L-70 -34 H-52"/>
+<path d="M-112 4 H-86"/>
+</g>
+
+<!-- Stitching vias -->
+<g fill="var(--soft)" stroke="var(--ink)" stroke-width="1.4">
+<circle cx="-68" cy="54" r="3.8"/>
+<circle cx="-54" cy="64" r="3.8"/>
+<circle cx="72" cy="-64" r="3.8"/>
+<circle cx="88" cy="58" r="3.8"/>
+<circle cx="-64" cy="-66" r="3.8"/>
+<circle cx="102" cy="-68" r="3.8"/>
+</g>
+
+<!-- USB-C receptacle (left edge) -->
+<rect x="-164" y="-44" width="52" height="72" rx="5" fill="var(--shade)"/>
+<rect x="-164" y="-32" width="11" height="48" rx="2.5" fill="var(--ink)"/>
+
+<!-- LDO & TVS block -->
+<rect x="-98" y="-34" width="24" height="24" rx="3" fill="var(--blue)"/>
+<rect x="-98" y="4" width="16" height="10" rx="2" fill="var(--shade)"/>
+
+<!-- 8 MHz crystal (bottom left) -->
+<rect x="-92" y="34" width="26" height="14" rx="3" fill="var(--soft)"/>
+<rect x="-88" y="38" width="18" height="6" rx="1.5" fill="var(--paper)" stroke-width="1.2"/>
+
+<!-- Reset button (top left) -->
+<rect x="-112" y="-84" width="28" height="28" rx="4" fill="var(--shade)"/>
+<circle cx="-98" cy="-70" r="8" fill="var(--hot)"/>
+
+<!-- LEDs -->
+<rect x="-132" y="48" width="16" height="10" rx="2" fill="var(--soft)"/>
+<circle cx="-124" cy="53" r="3" fill="var(--hot)"/>
+<rect x="-132" y="64" width="16" height="10" rx="2" fill="var(--soft)"/>
+<circle cx="-124" cy="69" r="3" fill="var(--blue)"/>
+
+<!-- Center LQFP-64 STM32F446RET6 -->
+<g transform="translate(8 -7)">
+<g fill="var(--shade)" stroke-width="1.2">
+<rect x="-32" y="-48" width="4" height="12"/>
+<rect x="-24" y="-48" width="4" height="12"/>
+<rect x="-16" y="-48" width="4" height="12"/>
+<rect x="-8" y="-48" width="4" height="12"/>
+<rect x="0" y="-48" width="4" height="12"/>
+<rect x="8" y="-48" width="4" height="12"/>
+<rect x="16" y="-48" width="4" height="12"/>
+<rect x="24" y="-48" width="4" height="12"/>
+
+<rect x="-32" y="36" width="4" height="12"/>
+<rect x="-24" y="36" width="4" height="12"/>
+<rect x="-16" y="36" width="4" height="12"/>
+<rect x="-8" y="36" width="4" height="12"/>
+<rect x="0" y="36" width="4" height="12"/>
+<rect x="8" y="36" width="4" height="12"/>
+<rect x="16" y="36" width="4" height="12"/>
+<rect x="24" y="36" width="4" height="12"/>
+
+<rect x="-48" y="-32" width="12" height="4"/>
+<rect x="-48" y="-24" width="12" height="4"/>
+<rect x="-48" y="-16" width="12" height="4"/>
+<rect x="-48" y="-8" width="12" height="4"/>
+<rect x="-48" y="0" width="12" height="4"/>
+<rect x="-48" y="8" width="12" height="4"/>
+<rect x="-48" y="16" width="12" height="4"/>
+<rect x="-48" y="24" width="12" height="4"/>
+
+<rect x="36" y="-32" width="12" height="4"/>
+<rect x="36" y="-24" width="12" height="4"/>
+<rect x="36" y="-16" width="12" height="4"/>
+<rect x="36" y="-8" width="12" height="4"/>
+<rect x="36" y="0" width="12" height="4"/>
+<rect x="36" y="8" width="12" height="4"/>
+<rect x="36" y="16" width="12" height="4"/>
+<rect x="36" y="24" width="12" height="4"/>
+</g>
+<rect x="-38" y="-38" width="76" height="76" rx="5" fill="var(--ink)"/>
+<rect x="-28" y="-28" width="56" height="56" rx="3" fill="var(--blue)"/>
+<circle cx="-18" cy="-18" r="3.5" fill="var(--paper)" stroke="none"/>
+<text x="0" y="3" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="var(--paper)" stroke="none">STM32</text>
+<text x="0" y="15" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="600" fill="var(--soft)" stroke="none">F446</text>
+</g>
+
+<!-- 4-LAYER PCB pill -->
+<rect x="-46" y="54" width="108" height="20" rx="4" fill="var(--soft)" stroke-width="1.5"/>
+<text x="8" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="var(--ink)" stroke="none">4-LAYER PCB</text>
+</g>
+</svg>

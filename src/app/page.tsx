@@ -12,7 +12,7 @@ import type { Project } from "@/data/projects";
 
 const skills = skillsByCategory();
 const icons = [Code2, Cpu, Cog, DraftingCompass];
-const featured = ["stm32-firmware", "gesture-controlled-robot", "competition-robotics"];
+const featured = ["stm32-firmware", "stm32-dev-board", "gesture-controlled-robot", "competition-robotics"];
 const priority = [...featured, "pcb-design-portfolio"];
 const ordered = [...projects].sort((a, b) =>
   (priority.includes(a.id) ? priority.indexOf(a.id) : priority.length) -
@@ -99,7 +99,7 @@ export default function HomePage() {
         {expanded && (
           <div className="mt-10 flex justify-center">
             <Link className="simple-button" href="/contact">
-              Get in touch <ArrowUpRight size={16} aria-hidden />
+              More projects <ArrowUpRight size={16} aria-hidden />
             </Link>
           </div>
         )}
