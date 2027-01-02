@@ -8,7 +8,7 @@ export const about = {
 
   bio: [
     "My first competition robots had opposite jobs. One had to follow a wall through a maze. The other had to spot the edge of a sumo ring and turn away before it drove out. I built and programmed both for school in 2024.",
-    "Later, I designed a robot that took steering commands from a webcam. I handled the architecture, assembly, wiring and hardware debugging, and used AI to generate the code. On my balancing robot, I learned how much two slightly different motors can complicate a control problem.",
+    "Later, I designed a robot that took steering commands from a webcam. I handled the architecture, assembly, wiring and hardware debugging. On my balancing robot, I learned how much two slightly different motors can complicate a control problem.",
     "I wanted to understand what happens between a command arriving and the hardware responding. For my STM32 project I wrote the firmware in C and built a Python client to stress-test it. One failed run taught me more about my receive queue than two clean runs did.",
     "I’m looking for a co-op where I can write firmware, bring up hardware and track down problems on the bench.",
   ],

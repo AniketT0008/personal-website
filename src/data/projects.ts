@@ -108,7 +108,7 @@ export const projectCategories: ProjectCategory[] = [
 export const projects: Project[] = [
   {
     id: "portfolio-builder",
-    teamNote: "Our team used AI to build the prototype. Turning repository files into an interview story raises a practical question of accuracy. I’d check each generated claim against the code before using it.",
+    teamNote: "Turning repository files into an interview story raises a practical question of accuracy. I’d check each generated claim against the code before using it.",
     cover: "/images/projects/portfolio-builder.svg",
     title: "ProjectForge AI",
     summary: "Turns GitHub repositories into technical documentation and interview stories.",
@@ -149,7 +149,7 @@ export const projects: Project[] = [
   },
   {
     id: "queuemerger",
-    teamNote: "We used AI to implement the grouping tool. One test I’d add is a pair of questions with the same error message but different causes. A TA should be able to split them.",
+    teamNote: "One test I’d add is a pair of questions with the same error message but different causes. A TA should be able to split them.",
     cover: "/images/projects/queuemerger.svg",
     thumbnail: "/images/projects/queuemerger.svg",
     thumbnailAlt: "Four questions grouped into two related topics",
@@ -169,7 +169,7 @@ export const projects: Project[] = [
   },
   {
     id: "adaptive-study-engine",
-    teamNote: "Our team used AI to implement the study workflow. A recall rating changes the next review date. Measuring retention would take a longer study.",
+    teamNote: "A recall rating changes the next review date. Measuring retention would take a longer study.",
     cover: "/images/projects/adaptive-study-engine.svg",
     thumbnail: "/images/projects/adaptive-study-engine.svg",
     thumbnailAlt: "Stack of study cards with a check mark",
@@ -189,7 +189,7 @@ export const projects: Project[] = [
   },
   {
     id: "aurora-ai",
-    teamNote: "We built the comparison prototype with AI-generated code. Giving each agent the same context makes disagreements visible. Agreement alone can’t establish that the advice is correct.",
+    teamNote: "Giving each agent the same context makes disagreements visible. Agreement alone can’t establish that the advice is correct.",
     cover: "/images/projects/aurora-ai.svg",
     title: "Aurora AI",
     summary: "Compares recommendations from multiple AI agents using the same personal context.",
@@ -264,7 +264,7 @@ export const projects: Project[] = [
     problem:
       "Estimate pitch and tune a two-wheel balancing controller before evaluating it with matched motors.",
     approach:
-      "The AI-generated firmware combines MPU-6050 accelerometer and gyroscope readings in a complementary filter. The ESP32 compares estimated pitch with a setpoint and sends a signed motor command to the L298N driver.",
+      "The firmware combines MPU-6050 accelerometer and gyroscope readings in a complementary filter. The ESP32 compares estimated pitch with a setpoint and sends a signed motor command to the L298N driver.",
     learned:
       "The robot still struggles to balance. I don’t yet know how much of the instability comes from the drivetrain. A matched-motor test would help separate mechanical effects from controller tuning.",
     githubUrl: "https://github.com/AniketT0008/pid-self-balancing-robot",

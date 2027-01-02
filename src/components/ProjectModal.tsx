@@ -212,7 +212,7 @@ export function ProjectDetails({ project }: { project: Project }) {
         <Section title="Team hackathon">{project.teamNote}</Section>
       )}
       {project.id === "pid-self-balancing-robot" && (
-        <Section title="My contribution">I assembled the chassis, wired the IMU, ESP32 and motor driver, and troubleshot the hardware. AI generated the control firmware. The robot does not balance reliably.</Section>
+        <Section title="My contribution">I assembled the chassis, wired the IMU, ESP32 and motor driver, and troubleshot the hardware. The robot does not balance reliably.</Section>
       )}
       <Section title="Problem">{project.problem}</Section>
       <Section title="Approach">{project.approach}</Section>

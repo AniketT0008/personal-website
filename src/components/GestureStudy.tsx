@@ -14,7 +14,7 @@ export function GestureStudy() {
   const [matrix, setMatrix] = useState(false);
   return (
     <div className="gesture-study overflow-y-auto px-5 py-4">
-      <p><b>My contribution.</b> I designed the system architecture, wired the ESP32 and motor driver, assembled the chassis and troubleshot the hardware. AI generated the Python software and ESP32 firmware.</p>
+      <p><b>My contribution.</b> I designed the system architecture, wired the ESP32 and motor driver, assembled the chassis and troubleshot the hardware.</p>
       <div className="gs-clips">
         {[
           ["gesture-robot", "Robot in motion"],
